@@ -1,0 +1,18 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.8.20). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/auth/__init__.py:52: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/oauth2/__init__.py:38: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+Traceback (most recent call last):
+  File "/data/users/yanrongen/DocuNet/tools/postprocess/ensemble_vote.py", line 120, in <module>
+    main()
+  File "/data/users/yanrongen/DocuNet/tools/postprocess/ensemble_vote.py", line 77, in main
+    dev_features = Dataset.read(dev_file)
+  File "/data/users/yanrongen/DocuNet/prepro.py", line 34, in read
+    return read_docred(self.transformers, file_in, save_file, self.tokenizer, self.max_seq_Length)
+  File "/data/users/yanrongen/DocuNet/prepro.py", line 61, in read_docred
+    data = json.load(fh)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/codecs.py", line 322, in decode
+    (result, consumed) = self._buffer_decode(data, self.errors, final)
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 0: invalid start byte

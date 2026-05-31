@@ -1,0 +1,14 @@
+args: Namespace(adam_epsilon=1e-06, bert_lr=5e-05, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=2, learning_rate=3e-05, load_path='', log_dir='./logs/docred/train_opf_hn.log', max_grad_norm=1.0, max_height=42, max_seq_length=512, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=20, pos_loss_weight=2.4, save_path='./checkpoint/docred/train_opf_hn.pt', seed=42, test_batch_size=2, test_file='test.json', tokenizer_name='', train_batch_size=2, train_file='train_opf_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+load preprocessed data from ./dataset/docred/train_opf_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 15270
+Warmup steps: 916
+| epoch  0 | step  100 | min/b  0.12 | lr [5.458515283842795e-06, 1.091703056768559e-05, 3.275109170305677e-06] | train loss 645.535
+| epoch  0 | step  200 | min/b  0.11 | lr [1.091703056768559e-05, 2.183406113537118e-05, 6.550218340611354e-06] | train loss 397.813
+| epoch  0 | step  300 | min/b  0.11 | lr [1.6375545851528384e-05, 3.275109170305677e-05, 9.82532751091703e-06] | train loss 137.808
+| epoch  0 | step  400 | min/b  0.11 | lr [2.183406113537118e-05, 4.366812227074236e-05, 1.3100436681222708e-05] | train loss 39.650
+| epoch  0 | step  500 | min/b  0.11 | lr [2.7292576419213978e-05, 5.4585152838427956e-05, 1.6375545851528387e-05] | train loss 21.419
+| epoch  0 | step  600 | min/b  0.11 | lr [3.275109170305677e-05, 6.550218340611354e-05, 1.965065502183406e-05] | train loss 17.111
+| epoch  0 | step  700 | min/b  0.11 | lr [3.8209606986899565e-05, 7.641921397379913e-05, 2.292576419213974e-05] | train loss 15.903
+-----------------------------------------------------------------------------------------

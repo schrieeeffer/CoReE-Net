@@ -1,0 +1,11 @@
+========== SLURM作业信息 ==========
+作业ID: 10004
+开始时间: Thu Mar 19 07:46:38 PM UTC 2026
+设置 CUDA_VISIBLE_DEVICES=1 (使用物理 GPU 1)
+========== 初始化Conda环境 ==========
+========== 验证 GPU 状态 ==========
+nvidia-smi 输出:
+Failed to initialize NVML: Insufficient Permissions
+========== 开始训练 ==========
+========== 作业完成 ==========
+结束时间: Thu Mar 19 07:46:54 PM UTC 2026

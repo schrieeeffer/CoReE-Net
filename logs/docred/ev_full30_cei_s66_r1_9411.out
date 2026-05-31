@@ -1,0 +1,50 @@
+Loading candidates from ./dataset/verifier_eval/dev_candidates.json...
+Loading Dev Data...
+load preprocessed data from ./dataset/Re-DocRED/dev_bert_docred.pkl.
+Loading model from ./checkpoint/docred/train_bert_full30_cei_s66.pt...
+Loaded model from 'checkpoint' key.
+Running inference and extracting scores...
+Processing batch 0/63
+Processing batch 10/63
+Processing batch 20/63
+Processing batch 30/63
+Processing batch 40/63
+Processing batch 50/63
+Processing batch 60/63
+Saving scores to ./dataset/verifier_eval/scores_full30_cei_s66_r1.json...
+{
+  "checkpoint": "./checkpoint/docred/train_bert_full30_cei_s66.pt",
+  "scores": "./dataset/verifier_eval/scores_full30_cei_s66_r1.json",
+  "baseline_th_0.5": {
+    "f1": 0.7511618081960286,
+    "f1ign": 0.742847667850763,
+    "p": 0.8568992363016238,
+    "r": 0.6686530895626013,
+    "n_pred": 13487,
+    "th": 0.5
+  },
+  "best_global_threshold": {
+    "f1": 0.7649019548962493,
+    "f1ign": 0.7524229281816945,
+    "p": 0.7951551476556159,
+    "r": 0.7368664660958112,
+    "n_pred": 16017,
+    "th": 0.02
+  },
+  "kfold_per_relation_threshold": {
+    "f1": 0.764303463508912,
+    "f1ign": 0.7530507260220088,
+    "p": 0.8134918043492457,
+    "r": 0.7207243693589447,
+    "n_pred": 15313,
+    "k_folds": 5
+  },
+  "optimistic_per_relation_threshold": {
+    "f1": 0.7723930890822204,
+    "f1ign": 0.7615363283092645,
+    "p": 0.8207682291666667,
+    "r": 0.7294029159916686,
+    "n_pred": 15360
+  },
+  "num_candidates": 27884
+}

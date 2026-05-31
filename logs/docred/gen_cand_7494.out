@@ -1,0 +1,57 @@
+Reading Training Data...
+load preprocessed data from ./dataset/docred/train_annotated_bert_docred.pkl.
+Reading Dev Data...
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+Loading checkpoint: ./checkpoint/docred/train_bert_hn_w2.5.pt
+Generating candidates using model from ./checkpoint/docred/train_bert_hn_w2.5.pt...
+Processing batch 0/382
+Processing batch 10/382
+Processing batch 20/382
+Processing batch 30/382
+Processing batch 40/382
+Processing batch 50/382
+Processing batch 60/382
+Processing batch 70/382
+Processing batch 80/382
+Processing batch 90/382
+Processing batch 100/382
+Processing batch 110/382
+Processing batch 120/382
+Processing batch 130/382
+Processing batch 140/382
+Processing batch 150/382
+Processing batch 160/382
+Processing batch 170/382
+Processing batch 180/382
+Processing batch 190/382
+Processing batch 200/382
+Processing batch 210/382
+Processing batch 220/382
+Processing batch 230/382
+Processing batch 240/382
+Processing batch 250/382
+Processing batch 260/382
+Processing batch 270/382
+Processing batch 280/382
+Processing batch 290/382
+Processing batch 300/382
+Processing batch 310/382
+Processing batch 320/382
+Processing batch 330/382
+Processing batch 340/382
+Processing batch 350/382
+Processing batch 360/382
+Processing batch 370/382
+Processing batch 380/382
+Generated 110794 candidates.
+Saved candidates to ./dataset/verifier/train_candidates.json
+Generating candidates using model from ./checkpoint/docred/train_bert_hn_w2.5.pt...
+Processing batch 0/63
+Processing batch 10/63
+Processing batch 20/63
+Processing batch 30/63
+Processing batch 40/63
+Processing batch 50/63
+Processing batch 60/63
+Generated 24649 candidates.
+Saved candidates to ./dataset/verifier/dev_candidates.json

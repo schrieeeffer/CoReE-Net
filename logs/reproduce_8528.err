@@ -1,0 +1,22 @@
+/var/spool/slurmd/job08528/slurm_script: line 16: /data/users/yanrongen/DocuNet/env/bin/activate: No such file or directory
+Traceback (most recent call last):
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/transformers/configuration_utils.py", line 601, in _get_config_dict
+    resolved_config_file = cached_path(
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/transformers/utils/hub.py", line 299, in cached_path
+    raise EnvironmentError(f"file {url_or_filename} not found")
+OSError: file bert-base-cased/config.json not found
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "train_balanceloss.py", line 420, in <module>
+    main()
+  File "train_balanceloss.py", line 369, in main
+    config = AutoConfig.from_pretrained(
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/transformers/models/auto/configuration_auto.py", line 705, in from_pretrained
+    config_dict, _ = PretrainedConfig.get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/transformers/configuration_utils.py", line 553, in get_config_dict
+    config_dict, kwargs = cls._get_config_dict(pretrained_model_name_or_path, **kwargs)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/transformers/configuration_utils.py", line 641, in _get_config_dict
+    raise EnvironmentError(
+OSError: Can't load config for 'bert-base-cased'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'bert-base-cased' is the correct path to a directory containing a config.json file

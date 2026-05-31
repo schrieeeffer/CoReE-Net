@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Large/generated ML assets
+checkpoint/
+checkpoints/
+outputs/
+submit_result/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+
+# Pretrained encoders and local model snapshots
+bert-base-cased/
+models/
+
+# Datasets and reproducible feature caches. Keep local data for experiments,
+# but do not publish raw benchmark files or generated caches by default.
+dataset/*
+!dataset/README.md
+
+# Logs are experiment evidence for this release.
+!logs/
+!logs/**
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Legacy local figure artifact
+model.png

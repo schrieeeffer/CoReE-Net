@@ -1,0 +1,10 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.8.20). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/auth/__init__.py:52: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/oauth2/__init__.py:38: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+Traceback (most recent call last):
+  File "/data/users/yanrongen/DocuNet/tools/postprocess/ensemble_vote.py", line 17, in <module>
+    from utils_sample import to_official, official_evaluate
+ImportError: cannot import name 'to_official' from 'utils_sample' (/data/users/yanrongen/DocuNet/utils_sample.py)

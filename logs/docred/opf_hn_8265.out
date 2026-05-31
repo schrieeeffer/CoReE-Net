@@ -1,0 +1,1376 @@
+args: Namespace(adam_epsilon=1e-06, bert_lr=5e-05, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=3e-05, load_path='', log_dir='./logs/docred/train_opf_hn.log', max_grad_norm=1.0, max_height=42, max_seq_length=512, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=20, pos_loss_weight=2.4, save_path='./checkpoint/docred/train_opf_hn.pt', seed=42, test_batch_size=1, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_opf_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 1
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/docred/train_opf_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 15260
+Warmup steps: 915
+| epoch  0 | step  100 | min/b  0.08 | lr [5.46448087431694e-06, 1.092896174863388e-05, 3.2786885245901638e-06] | train loss 650.103
+| epoch  0 | step  200 | min/b  0.08 | lr [1.092896174863388e-05, 2.185792349726776e-05, 6.5573770491803276e-06] | train loss 400.951
+| epoch  0 | step  300 | min/b  0.08 | lr [1.6393442622950818e-05, 3.2786885245901635e-05, 9.836065573770491e-06] | train loss 142.788
+| epoch  0 | step  400 | min/b  0.08 | lr [2.185792349726776e-05, 4.371584699453552e-05, 1.3114754098360655e-05] | train loss 47.293
+| epoch  0 | step  500 | min/b  0.09 | lr [2.7322404371584703e-05, 5.4644808743169406e-05, 1.639344262295082e-05] | train loss 30.060
+| epoch  0 | step  600 | min/b  0.08 | lr [3.2786885245901635e-05, 6.557377049180327e-05, 1.9672131147540982e-05] | train loss 26.197
+| epoch  0 | step  700 | min/b  0.08 | lr [3.825136612021858e-05, 7.650273224043716e-05, 2.2950819672131146e-05] | train loss 25.443
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   0 | time:  5.81s | dev_result:{'dev_F1': 0, 'dev_F1_ign': 0, 'dev_re_p': 0.0, 'dev_re_r': 0.0, 'dev_average_loss': 0.026058785263448955}
+-----------------------------------------------------------------------------------------
+| epoch   0 | best_f1:0
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  1 | step  800 | min/b  0.03 | lr [4.371584699453552e-05, 8.743169398907104e-05, 2.622950819672131e-05] | train loss 24.810
+| epoch  1 | step  900 | min/b  0.08 | lr [4.918032786885246e-05, 9.836065573770493e-05, 2.9508196721311474e-05] | train loss 24.479
+| epoch  1 | step 1000 | min/b  0.08 | lr [4.97037295224817e-05, 9.94074590449634e-05, 2.982223771348902e-05] | train loss 24.262
+| epoch  1 | step 1100 | min/b  0.08 | lr [4.9355176019519e-05, 9.8710352039038e-05, 2.96131056117114e-05] | train loss 22.072
+| epoch  1 | step 1200 | min/b  0.08 | lr [4.900662251655629e-05, 9.801324503311259e-05, 2.9403973509933775e-05] | train loss 20.141
+| epoch  1 | step 1300 | min/b  0.08 | lr [4.865806901359359e-05, 9.731613802718717e-05, 2.9194841408156154e-05] | train loss 18.259
+| epoch  1 | step 1400 | min/b  0.08 | lr [4.830951551063088e-05, 9.661903102126176e-05, 2.898570930637853e-05] | train loss 17.031
+| epoch  1 | step 1500 | min/b  0.08 | lr [4.796096200766818e-05, 9.592192401533636e-05, 2.877657720460091e-05] | train loss 16.155
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   1 | time:  4.76s | dev_result:{'dev_F1': 0.9828639801717877, 'dev_F1_ign': 0.9382097808983932, 'dev_re_p': 1.8800065391531797, 'dev_re_r': 0.6653552418421662, 'dev_average_loss': 0.01614406150393188}
+-----------------------------------------------------------------------------------------
+| epoch   1 | best_f1:0.009828639801717876
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  2 | step 1600 | min/b  0.06 | lr [4.7612408504705476e-05, 9.522481700941095e-05, 2.8567445102823284e-05] | train loss 15.291
+| epoch  2 | step 1700 | min/b  0.08 | lr [4.726385500174277e-05, 9.452771000348554e-05, 2.835831300104566e-05] | train loss 14.137
+| epoch  2 | step 1800 | min/b  0.08 | lr [4.6915301498780065e-05, 9.383060299756013e-05, 2.814918089926804e-05] | train loss 13.741
+| epoch  2 | step 1900 | min/b  0.08 | lr [4.656674799581736e-05, 9.313349599163472e-05, 2.7940048797490415e-05] | train loss 13.146
+| epoch  2 | step 2000 | min/b  0.08 | lr [4.621819449285465e-05, 9.24363889857093e-05, 2.773091669571279e-05] | train loss 12.904
+| epoch  2 | step 2100 | min/b  0.08 | lr [4.586964098989195e-05, 9.17392819797839e-05, 2.752178459393517e-05] | train loss 12.449
+| epoch  2 | step 2200 | min/b  0.08 | lr [4.552108748692925e-05, 9.10421749738585e-05, 2.731265249215755e-05] | train loss 11.947
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   2 | time:  4.76s | dev_result:{'dev_F1': 1.0684399282725643, 'dev_F1_ign': 1.0046945353986834, 'dev_re_p': 1.5078026149304091, 'dev_re_r': 0.8273547789863457, 'dev_average_loss': 0.012191672813147307}
+-----------------------------------------------------------------------------------------
+| epoch   2 | best_f1:0.010684399282725642
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  3 | step 2300 | min/b  0.01 | lr [4.517253398396654e-05, 9.034506796793308e-05, 2.7103520390379925e-05] | train loss 11.236
+| epoch  3 | step 2400 | min/b  0.08 | lr [4.4823980481003836e-05, 8.964796096200767e-05, 2.68943882886023e-05] | train loss 10.619
+| epoch  3 | step 2500 | min/b  0.08 | lr [4.447542697804113e-05, 8.895085395608226e-05, 2.6685256186824677e-05] | train loss 10.248
+| epoch  3 | step 2600 | min/b  0.08 | lr [4.412687347507843e-05, 8.825374695015686e-05, 2.6476124085047056e-05] | train loss 10.200
+| epoch  3 | step 2700 | min/b  0.08 | lr [4.3778319972115725e-05, 8.755663994423145e-05, 2.626699198326943e-05] | train loss 10.339
+| epoch  3 | step 2800 | min/b  0.08 | lr [4.342976646915302e-05, 8.685953293830604e-05, 2.605785988149181e-05] | train loss 9.561
+| epoch  3 | step 2900 | min/b  0.08 | lr [4.308121296619031e-05, 8.616242593238063e-05, 2.5848727779714186e-05] | train loss 9.668
+| epoch  3 | step 3000 | min/b  0.08 | lr [4.273265946322761e-05, 8.546531892645521e-05, 2.5639595677936566e-05] | train loss 9.351
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   3 | time:  4.74s | dev_result:{'dev_F1': 1.0489242783860349, 'dev_F1_ign': 0.9892703504448198, 'dev_re_p': 1.550124462548088, 'dev_re_r': 0.7926405924554502, 'dev_average_loss': 0.010092698928667232}
+-----------------------------------------------------------------------------------------
+| epoch  4 | step 3100 | min/b  0.04 | lr [4.23841059602649e-05, 8.47682119205298e-05, 2.543046357615894e-05] | train loss 8.847
+| epoch  4 | step 3200 | min/b  0.08 | lr [4.2035552457302195e-05, 8.407110491460439e-05, 2.5221331474381317e-05] | train loss 8.453
+| epoch  4 | step 3300 | min/b  0.08 | lr [4.1686998954339496e-05, 8.337399790867899e-05, 2.5012199372603696e-05] | train loss 8.546
+| epoch  4 | step 3400 | min/b  0.08 | lr [4.133844545137679e-05, 8.267689090275358e-05, 2.4803067270826072e-05] | train loss 8.375
+| epoch  4 | step 3500 | min/b  0.08 | lr [4.0989891948414084e-05, 8.197978389682817e-05, 2.4593935169048448e-05] | train loss 8.461
+| epoch  4 | step 3600 | min/b  0.08 | lr [4.064133844545138e-05, 8.128267689090276e-05, 2.4384803067270827e-05] | train loss 8.166
+| epoch  4 | step 3700 | min/b  0.08 | lr [4.029278494248868e-05, 8.058556988497736e-05, 2.4175670965493206e-05] | train loss 8.095
+| epoch  4 | step 3800 | min/b  0.08 | lr [3.9944231439525967e-05, 7.988846287905193e-05, 2.3966538863715582e-05] | train loss 7.920
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   4 | time:  5.74s | dev_result:{'dev_F1': 1.0497066995986415, 'dev_F1_ign': 0.9963251011641694, 'dev_re_p': 1.2892896266958793, 'dev_re_r': 0.8852117565378385, 'dev_average_loss': 0.009041314168600366}
+-----------------------------------------------------------------------------------------
+| epoch  5 | step 3900 | min/b  0.07 | lr [3.959567793656326e-05, 7.919135587312652e-05, 2.3757406761937958e-05] | train loss 7.739
+| epoch  5 | step 4000 | min/b  0.08 | lr [3.9247124433600555e-05, 7.849424886720111e-05, 2.3548274660160333e-05] | train loss 7.208
+| epoch  5 | step 4100 | min/b  0.08 | lr [3.8898570930637856e-05, 7.779714186127571e-05, 2.3339142558382713e-05] | train loss 7.210
+| epoch  5 | step 4200 | min/b  0.08 | lr [3.855001742767515e-05, 7.71000348553503e-05, 2.313001045660509e-05] | train loss 7.101
+| epoch  5 | step 4300 | min/b  0.08 | lr [3.8201463924712444e-05, 7.640292784942489e-05, 2.2920878354827464e-05] | train loss 7.198
+| epoch  5 | step 4400 | min/b  0.08 | lr [3.785291042174974e-05, 7.570582084349948e-05, 2.2711746253049843e-05] | train loss 7.042
+| epoch  5 | step 4500 | min/b  0.08 | lr [3.750435691878704e-05, 7.500871383757408e-05, 2.2502614151272223e-05] | train loss 7.149
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   5 | time:  4.62s | dev_result:{'dev_F1': 0.9794449811773329, 'dev_F1_ign': 0.9317295344111076, 'dev_re_p': 1.154480483782298, 'dev_re_r': 0.8504975700069429, 'dev_average_loss': 0.008331651711603627}
+-----------------------------------------------------------------------------------------
+| epoch  6 | step 4600 | min/b  0.02 | lr [3.715580341582433e-05, 7.431160683164867e-05, 2.2293482049494598e-05] | train loss 6.986
+| epoch  6 | step 4700 | min/b  0.08 | lr [3.680724991286163e-05, 7.361449982572325e-05, 2.2084349947716974e-05] | train loss 6.527
+| epoch  6 | step 4800 | min/b  0.08 | lr [3.645869640989892e-05, 7.291739281979784e-05, 2.1875217845939353e-05] | train loss 6.631
+| epoch  6 | step 4900 | min/b  0.08 | lr [3.6110142906936215e-05, 7.222028581387243e-05, 2.166608574416173e-05] | train loss 6.411
+| epoch  6 | step 5000 | min/b  0.08 | lr [3.576158940397351e-05, 7.152317880794702e-05, 2.1456953642384105e-05] | train loss 6.453
+| epoch  6 | step 5100 | min/b  0.08 | lr [3.54130359010108e-05, 7.08260718020216e-05, 2.1247821540606484e-05] | train loss 6.306
+| epoch  6 | step 5200 | min/b  0.08 | lr [3.5064482398048104e-05, 7.012896479609621e-05, 2.1038689438828863e-05] | train loss 6.512
+| epoch  6 | step 5300 | min/b  0.08 | lr [3.47159288950854e-05, 6.94318577901708e-05, 2.082955733705124e-05] | train loss 6.037
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   6 | time:  4.76s | dev_result:{'dev_F1': 0.9557448576771245, 'dev_F1_ign': 0.9052884390444816, 'dev_re_p': 1.1902708297395204, 'dev_re_r': 0.7984262902105995, 'dev_average_loss': 0.008160396260209382}
+-----------------------------------------------------------------------------------------
+| epoch  7 | step 5400 | min/b  0.05 | lr [3.436737539212269e-05, 6.873475078424538e-05, 2.0620425235273615e-05] | train loss 6.005
+| epoch  7 | step 5500 | min/b  0.08 | lr [3.4018821889159986e-05, 6.803764377831997e-05, 2.041129313349599e-05] | train loss 5.768
+| epoch  7 | step 5600 | min/b  0.08 | lr [3.367026838619729e-05, 6.734053677239457e-05, 2.020216103171837e-05] | train loss 5.953
+| epoch  7 | step 5700 | min/b  0.08 | lr [3.332171488323458e-05, 6.664342976646916e-05, 1.9993028929940745e-05] | train loss 5.722
+| epoch  7 | step 5800 | min/b  0.08 | lr [3.2973161380271875e-05, 6.594632276054375e-05, 1.978389682816312e-05] | train loss 5.739
+| epoch  7 | step 5900 | min/b  0.08 | lr [3.262460787730917e-05, 6.524921575461834e-05, 1.9574764726385504e-05] | train loss 5.769
+| epoch  7 | step 6000 | min/b  0.08 | lr [3.2276054374346463e-05, 6.455210874869293e-05, 1.936563262460788e-05] | train loss 5.869
+| epoch  7 | step 6100 | min/b  0.08 | lr [3.192750087138376e-05, 6.385500174276752e-05, 1.9156500522830255e-05] | train loss 5.480
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   7 | time:  4.76s | dev_result:{'dev_F1': 0.9181280755639222, 'dev_F1_ign': 0.870073457464542, 'dev_re_p': 1.0696421700654097, 'dev_re_r': 0.8042119879657486, 'dev_average_loss': 0.007721745208604261}
+-----------------------------------------------------------------------------------------
+| epoch  8 | step 6200 | min/b  0.08 | lr [3.157894736842105e-05, 6.31578947368421e-05, 1.894736842105263e-05] | train loss 5.417
+| epoch  8 | step 6300 | min/b  0.08 | lr [3.123039386545835e-05, 6.24607877309167e-05, 1.873823631927501e-05] | train loss 5.445
+| epoch  8 | step 6400 | min/b  0.08 | lr [3.0881840362495647e-05, 6.176368072499129e-05, 1.8529104217497386e-05] | train loss 5.112
+| epoch  8 | step 6500 | min/b  0.08 | lr [3.053328685953294e-05, 6.106657371906588e-05, 1.8319972115719762e-05] | train loss 5.242
+| epoch  8 | step 6600 | min/b  0.08 | lr [3.018473335657023e-05, 6.036946671314046e-05, 1.811084001394214e-05] | train loss 5.268
+| epoch  8 | step 6700 | min/b  0.08 | lr [2.9836179853607532e-05, 5.9672359707215064e-05, 1.790170791216452e-05] | train loss 5.217
+| epoch  8 | step 6800 | min/b  0.08 | lr [2.9487626350644826e-05, 5.897525270128965e-05, 1.7692575810386896e-05] | train loss 5.166
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   8 | time:  5.86s | dev_result:{'dev_F1': 1.0258014073494919, 'dev_F1_ign': 0.9681645664821692, 'dev_re_p': 1.1163297256823905, 'dev_re_r': 0.9488544318444805, 'dev_average_loss': 0.007554821294383146}
+-----------------------------------------------------------------------------------------
+| epoch  9 | step 6900 | min/b  0.03 | lr [2.913907284768212e-05, 5.827814569536424e-05, 1.748344370860927e-05] | train loss 5.033
+| epoch  9 | step 7000 | min/b  0.08 | lr [2.8790519344719414e-05, 5.758103868943883e-05, 1.7274311606831647e-05] | train loss 4.755
+| epoch  9 | step 7100 | min/b  0.08 | lr [2.8441965841756712e-05, 5.6883931683513424e-05, 1.7065179505054026e-05] | train loss 4.849
+| epoch  9 | step 7200 | min/b  0.08 | lr [2.8093412338794006e-05, 5.618682467758801e-05, 1.6856047403276402e-05] | train loss 4.841
+| epoch  9 | step 7300 | min/b  0.08 | lr [2.77448588358313e-05, 5.54897176716626e-05, 1.6646915301498778e-05] | train loss 4.968
+| epoch  9 | step 7400 | min/b  0.08 | lr [2.7396305332868598e-05, 5.4792610665737195e-05, 1.643778319972116e-05] | train loss 4.857
+| epoch  9 | step 7500 | min/b  0.08 | lr [2.704775182990589e-05, 5.409550365981178e-05, 1.6228651097943536e-05] | train loss 4.794
+| epoch  9 | step 7600 | min/b  0.08 | lr [2.6699198326943186e-05, 5.339839665388637e-05, 1.6019518996165912e-05] | train loss 4.992
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch   9 | time:  4.83s | dev_result:{'dev_F1': 0.9407753504230333, 'dev_F1_ign': 0.8860331413980272, 'dev_re_p': 1.0352973874374651, 'dev_re_r': 0.8620689655172413, 'dev_average_loss': 0.0074288049875758586}
+-----------------------------------------------------------------------------------------
+| epoch 10 | step 7700 | min/b  0.06 | lr [2.635064482398048e-05, 5.270128964796096e-05, 1.5810386894388288e-05] | train loss 4.930
+| epoch 10 | step 7800 | min/b  0.08 | lr [2.600209132101778e-05, 5.200418264203556e-05, 1.5601254792610667e-05] | train loss 4.576
+| epoch 10 | step 7900 | min/b  0.08 | lr [2.5653537818055075e-05, 5.130707563611015e-05, 1.5392122690833043e-05] | train loss 4.528
+| epoch 10 | step 8000 | min/b  0.08 | lr [2.5304984315092365e-05, 5.060996863018473e-05, 1.518299058905542e-05] | train loss 4.608
+| epoch 10 | step 8100 | min/b  0.08 | lr [2.4956430812129663e-05, 4.9912861624259326e-05, 1.4973858487277798e-05] | train loss 4.485
+| epoch 10 | step 8200 | min/b  0.08 | lr [2.4607877309166957e-05, 4.9215754618333914e-05, 1.4764726385500174e-05] | train loss 4.512
+| epoch 10 | step 8300 | min/b  0.08 | lr [2.4259323806204255e-05, 4.851864761240851e-05, 1.4555594283722553e-05] | train loss 4.455
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  10 | time:  4.78s | dev_result:{'dev_F1': 1.0299533913496952, 'dev_F1_ign': 0.9725875732835817, 'dev_re_p': 1.179368515339255, 'dev_re_r': 0.9141402453135848, 'dev_average_loss': 0.007348665520865325}
+-----------------------------------------------------------------------------------------
+| epoch 11 | step 8400 | min/b  0.01 | lr [2.391077030324155e-05, 4.78215406064831e-05, 1.4346462181944928e-05] | train loss 4.295
+| epoch 11 | step 8500 | min/b  0.08 | lr [2.3562216800278843e-05, 4.7124433600557685e-05, 1.4137330080167306e-05] | train loss 4.275
+| epoch 11 | step 8600 | min/b  0.08 | lr [2.3213663297316137e-05, 4.6427326594632274e-05, 1.3928197978389682e-05] | train loss 4.145
+| epoch 11 | step 8700 | min/b  0.08 | lr [2.2865109794353434e-05, 4.573021958870687e-05, 1.3719065876612061e-05] | train loss 4.270
+| epoch 11 | step 8800 | min/b  0.08 | lr [2.2516556291390732e-05, 4.5033112582781463e-05, 1.3509933774834438e-05] | train loss 4.313
+| epoch 11 | step 8900 | min/b  0.08 | lr [2.2168002788428026e-05, 4.433600557685605e-05, 1.3300801673056814e-05] | train loss 4.299
+| epoch 11 | step 9000 | min/b  0.08 | lr [2.181944928546532e-05, 4.363889857093064e-05, 1.3091669571279192e-05] | train loss 4.125
+| epoch 11 | step 9100 | min/b  0.08 | lr [2.1470895782502614e-05, 4.294179156500523e-05, 1.2882537469501569e-05] | train loss 4.421
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  11 | time:  6.02s | dev_result:{'dev_F1': 0.9312638580931265, 'dev_F1_ign': 0.8829650602930841, 'dev_re_p': 1.0289794204115918, 'dev_re_r': 0.8504975700069429, 'dev_average_loss': 0.007405714464024641}
+-----------------------------------------------------------------------------------------
+| epoch 12 | step 9200 | min/b  0.04 | lr [2.112234227953991e-05, 4.224468455907982e-05, 1.2673405367723947e-05] | train loss 4.123
+| epoch 12 | step 9300 | min/b  0.08 | lr [2.0773788776577206e-05, 4.154757755315441e-05, 1.2464273265946322e-05] | train loss 4.053
+| epoch 12 | step 9400 | min/b  0.08 | lr [2.0425235273614503e-05, 4.0850470547229006e-05, 1.22551411641687e-05] | train loss 4.012
+| epoch 12 | step 9500 | min/b  0.08 | lr [2.0076681770651794e-05, 4.015336354130359e-05, 1.2046009062391077e-05] | train loss 4.084
+| epoch 12 | step 9600 | min/b  0.08 | lr [1.972812826768909e-05, 3.945625653537818e-05, 1.1836876960613455e-05] | train loss 4.155
+| epoch 12 | step 9700 | min/b  0.08 | lr [1.9379574764726385e-05, 3.875914952945277e-05, 1.162774485883583e-05] | train loss 3.988
+| epoch 12 | step 9800 | min/b  0.08 | lr [1.9031021261763683e-05, 3.8062042523527365e-05, 1.141861275705821e-05] | train loss 3.933
+| epoch 12 | step 9900 | min/b  0.08 | lr [1.8682467758800977e-05, 3.7364935517601954e-05, 1.1209480655280585e-05] | train loss 3.798
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  12 | time:  4.84s | dev_result:{'dev_F1': 0.9032840828440544, 'dev_F1_ign': 0.8613735487013175, 'dev_re_p': 1.0208546011375237, 'dev_re_r': 0.8099976857208979, 'dev_average_loss': 0.007373227425850928}
+-----------------------------------------------------------------------------------------
+| epoch 13 | step 10000 | min/b  0.07 | lr [1.833391425583827e-05, 3.666782851167654e-05, 1.1000348553502963e-05] | train loss 3.863
+| epoch 13 | step 10100 | min/b  0.08 | lr [1.798536075287557e-05, 3.597072150575114e-05, 1.079121645172534e-05] | train loss 3.872
+| epoch 13 | step 10200 | min/b  0.08 | lr [1.7636807249912862e-05, 3.5273614499825725e-05, 1.0582084349947718e-05] | train loss 3.840
+| epoch 13 | step 10300 | min/b  0.08 | lr [1.728825374695016e-05, 3.457650749390032e-05, 1.0372952248170095e-05] | train loss 3.730
+| epoch 13 | step 10400 | min/b  0.08 | lr [1.6939700243987454e-05, 3.387940048797491e-05, 1.0163820146392471e-05] | train loss 3.837
+| epoch 13 | step 10500 | min/b  0.08 | lr [1.6591146741024748e-05, 3.3182293482049496e-05, 9.954688044614849e-06] | train loss 3.886
+| epoch 13 | step 10600 | min/b  0.08 | lr [1.6242593238062042e-05, 3.2485186476124084e-05, 9.745555942837226e-06] | train loss 3.892
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  13 | time:  4.69s | dev_result:{'dev_F1': 0.9847863139953286, 'dev_F1_ign': 0.9366652996683078, 'dev_re_p': 1.083483817196833, 'dev_re_r': 0.9025688498032862, 'dev_average_loss': 0.0074301426388847175}
+-----------------------------------------------------------------------------------------
+| epoch 14 | step 10700 | min/b  0.02 | lr [1.589403973509934e-05, 3.178807947019868e-05, 9.536423841059603e-06] | train loss 3.759
+| epoch 14 | step 10800 | min/b  0.08 | lr [1.5545486232136634e-05, 3.109097246427327e-05, 9.32729173928198e-06] | train loss 3.700
+| epoch 14 | step 10900 | min/b  0.08 | lr [1.519693272917393e-05, 3.039386545834786e-05, 9.118159637504357e-06] | train loss 3.513
+| epoch 14 | step 11000 | min/b  0.08 | lr [1.4848379226211224e-05, 2.9696758452422447e-05, 8.909027535726734e-06] | train loss 3.747
+| epoch 14 | step 11100 | min/b  0.08 | lr [1.449982572324852e-05, 2.899965144649704e-05, 8.699895433949112e-06] | train loss 3.935
+| epoch 14 | step 11200 | min/b  0.08 | lr [1.4151272220285813e-05, 2.8302544440571627e-05, 8.490763332171487e-06] | train loss 3.668
+| epoch 14 | step 11300 | min/b  0.08 | lr [1.380271871732311e-05, 2.760543743464622e-05, 8.281631230393867e-06] | train loss 3.508
+| epoch 14 | step 11400 | min/b  0.08 | lr [1.3454165214360407e-05, 2.6908330428720813e-05, 8.072499128616244e-06] | train loss 3.515
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  14 | time:  4.77s | dev_result:{'dev_F1': 0.9819652140427444, 'dev_F1_ign': 0.9339256821701095, 'dev_re_p': 1.1024643320363166, 'dev_re_r': 0.8852117565378385, 'dev_average_loss': 0.007269208196499676}
+-----------------------------------------------------------------------------------------
+| epoch 15 | step 11500 | min/b  0.05 | lr [1.31056117113977e-05, 2.62112234227954e-05, 7.86336702683862e-06] | train loss 3.640
+| epoch 15 | step 11600 | min/b  0.09 | lr [1.2757058208434997e-05, 2.5514116416869993e-05, 7.654234925060997e-06] | train loss 3.607
+| epoch 15 | step 11700 | min/b  0.08 | lr [1.240850470547229e-05, 2.481700941094458e-05, 7.445102823283374e-06] | train loss 3.535
+| epoch 15 | step 11800 | min/b  0.08 | lr [1.2059951202509585e-05, 2.411990240501917e-05, 7.235970721505751e-06] | train loss 3.612
+| epoch 15 | step 11900 | min/b  0.08 | lr [1.171139769954688e-05, 2.342279539909376e-05, 7.026838619728128e-06] | train loss 3.396
+| epoch 15 | step 12000 | min/b  0.08 | lr [1.1362844196584176e-05, 2.2725688393168353e-05, 6.8177065179505054e-06] | train loss 3.549
+| epoch 15 | step 12100 | min/b  0.08 | lr [1.1014290693621472e-05, 2.2028581387242944e-05, 6.608574416172883e-06] | train loss 3.386
+| epoch 15 | step 12200 | min/b  0.08 | lr [1.0665737190658768e-05, 2.1331474381317536e-05, 6.39944231439526e-06] | train loss 3.532
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  15 | time:  5.77s | dev_result:{'dev_F1': 1.0113544704349444, 'dev_F1_ign': 0.9503788016173202, 'dev_re_p': 1.0903010033444815, 'dev_re_r': 0.9430687340893312, 'dev_average_loss': 0.007370488325599581}
+-----------------------------------------------------------------------------------------
+| epoch 16 | step 12300 | min/b  0.08 | lr [1.0317183687696062e-05, 2.0634367375392124e-05, 6.190310212617637e-06] | train loss 3.302
+| epoch 16 | step 12400 | min/b  0.08 | lr [9.968630184733358e-06, 1.9937260369466715e-05, 5.9811781108400144e-06] | train loss 3.358
+| epoch 16 | step 12500 | min/b  0.08 | lr [9.620076681770652e-06, 1.9240153363541304e-05, 5.772046009062391e-06] | train loss 3.423
+| epoch 16 | step 12600 | min/b  0.08 | lr [9.271523178807948e-06, 1.8543046357615895e-05, 5.5629139072847685e-06] | train loss 3.453
+| epoch 16 | step 12700 | min/b  0.08 | lr [8.922969675845243e-06, 1.7845939351690487e-05, 5.353781805507145e-06] | train loss 3.422
+| epoch 16 | step 12800 | min/b  0.08 | lr [8.574416172882537e-06, 1.7148832345765075e-05, 5.144649703729523e-06] | train loss 3.342
+| epoch 16 | step 12900 | min/b  0.08 | lr [8.225862669919833e-06, 1.6451725339839666e-05, 4.935517601951899e-06] | train loss 3.409
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  16 | time:  4.79s | dev_result:{'dev_F1': 0.8850684495383634, 'dev_F1_ign': 0.8333581090470641, 'dev_re_p': 0.9840011326631743, 'dev_re_r': 0.8042119879657486, 'dev_average_loss': 0.007449482551193796}
+-----------------------------------------------------------------------------------------
+| epoch 17 | step 13000 | min/b  0.02 | lr [7.877309166957127e-06, 1.5754618333914255e-05, 4.726385500174277e-06] | train loss 3.246
+| epoch 17 | step 13100 | min/b  0.08 | lr [7.528755663994423e-06, 1.5057511327988846e-05, 4.517253398396654e-06] | train loss 3.426
+| epoch 17 | step 13200 | min/b  0.08 | lr [7.180202161031718e-06, 1.4360404322063436e-05, 4.308121296619031e-06] | train loss 3.298
+| epoch 17 | step 13300 | min/b  0.08 | lr [6.831648658069014e-06, 1.3663297316138028e-05, 4.098989194841408e-06] | train loss 3.375
+| epoch 17 | step 13400 | min/b  0.08 | lr [6.483095155106309e-06, 1.2966190310212617e-05, 3.889857093063785e-06] | train loss 3.330
+| epoch 17 | step 13500 | min/b  0.08 | lr [6.1345416521436045e-06, 1.2269083304287209e-05, 3.6807249912861623e-06] | train loss 3.142
+| epoch 17 | step 13600 | min/b  0.08 | lr [5.785988149180899e-06, 1.1571976298361799e-05, 3.4715928895085394e-06] | train loss 3.226
+| epoch 17 | step 13700 | min/b  0.08 | lr [5.437434646218194e-06, 1.0874869292436389e-05, 3.2624607877309164e-06] | train loss 3.444
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  17 | time:  4.73s | dev_result:{'dev_F1': 0.9327115256495668, 'dev_F1_ign': 0.874675006522927, 'dev_re_p': 1.0325208962562338, 'dev_re_r': 0.8504975700069429, 'dev_average_loss': 0.00742161431896966}
+-----------------------------------------------------------------------------------------
+| epoch 18 | step 13800 | min/b  0.06 | lr [5.088881143255489e-06, 1.0177762286510979e-05, 3.053328685953294e-06] | train loss 3.290
+| epoch 18 | step 13900 | min/b  0.08 | lr [4.740327640292785e-06, 9.48065528058557e-06, 2.8441965841756714e-06] | train loss 3.277
+| epoch 18 | step 14000 | min/b  0.08 | lr [4.391774137330081e-06, 8.783548274660162e-06, 2.6350644823980484e-06] | train loss 3.301
+| epoch 18 | step 14100 | min/b  0.08 | lr [4.043220634367376e-06, 8.086441268734752e-06, 2.4259323806204255e-06] | train loss 3.292
+| epoch 18 | step 14200 | min/b  0.08 | lr [3.6946671314046707e-06, 7.389334262809341e-06, 2.2168002788428025e-06] | train loss 3.308
+| epoch 18 | step 14300 | min/b  0.08 | lr [3.346113628441966e-06, 6.692227256883932e-06, 2.0076681770651795e-06] | train loss 3.146
+| epoch 18 | step 14400 | min/b  0.08 | lr [2.9975601254792614e-06, 5.995120250958523e-06, 1.7985360752875568e-06] | train loss 3.215
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  18 | time:  4.81s | dev_result:{'dev_F1': 0.9362275161114496, 'dev_F1_ign': 0.8880126246348884, 'dev_re_p': 1.0499820208558073, 'dev_re_r': 0.8447118722517936, 'dev_average_loss': 0.007542840753681957}
+-----------------------------------------------------------------------------------------
+| epoch 19 | step 14500 | min/b  0.00 | lr [2.6490066225165563e-06, 5.298013245033113e-06, 1.5894039735099338e-06] | train loss 3.198
+| epoch 19 | step 14600 | min/b  0.08 | lr [2.3004531195538517e-06, 4.600906239107703e-06, 1.3802718717323109e-06] | train loss 3.303
+| epoch 19 | step 14700 | min/b  0.08 | lr [1.951899616591147e-06, 3.903799233182294e-06, 1.1711397699546881e-06] | train loss 3.129
+| epoch 19 | step 14800 | min/b  0.08 | lr [1.6033461136284422e-06, 3.2066922272568843e-06, 9.620076681770652e-07] | train loss 3.161
+| epoch 19 | step 14900 | min/b  0.08 | lr [1.254792610665737e-06, 2.509585221331474e-06, 7.528755663994423e-07] | train loss 3.223
+| epoch 19 | step 15000 | min/b  0.08 | lr [9.062391077030325e-07, 1.812478215406065e-06, 5.437434646218195e-07] | train loss 3.212
+| epoch 19 | step 15100 | min/b  0.08 | lr [5.576856047403277e-07, 1.1153712094806554e-06, 3.3461136284419657e-07] | train loss 3.150
+| epoch 19 | step 15200 | min/b  0.08 | lr [2.0913210177762288e-07, 4.1826420355524575e-07, 1.2547926106657372e-07] | train loss 3.179
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500
+| epoch  19 | time:  5.74s | dev_result:{'dev_F1': 0.9181085679432441, 'dev_F1_ign': 0.8762140444441048, 'dev_re_p': 1.0312252109324296, 'dev_re_r': 0.8273547789863457, 'dev_average_loss': 0.00755865214363439}
+-----------------------------------------------------------------------------------------

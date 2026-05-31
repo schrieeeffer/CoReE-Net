@@ -1,0 +1,26 @@
+/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/transformers/optimization.py:591: FutureWarning: This implementation of AdamW is deprecated and will be removed in a future version. Use the PyTorch implementation torch.optim.AdamW instead, or set `no_deprecation_warning=True` to disable this warning
+  warnings.warn(
+Traceback (most recent call last):
+  File "train_balanceloss.py", line 403, in <module>
+    main()
+  File "train_balanceloss.py", line 392, in main
+    train(args, model, train_features, dev_features, test_features)
+  File "train_balanceloss.py", line 142, in train
+    finetune(train_features, optimizer, args.num_train_epochs, num_steps, model)
+  File "train_balanceloss.py", line 64, in finetune
+    outputs = model(**inputs)
+  File "/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/users/yanrongen/DocuNet/model_balanceloss.py", line 102, in forward
+    sequence_output, pooled_output = self.encode(input_ids, attention_mask)
+  File "/data/users/yanrongen/DocuNet/model_balanceloss.py", line 55, in encode
+    sequence_output, pooled_output = self.model(
+  File "/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/data/users/yanrongen/conda-envs/docunet_env/lib/python3.8/site-packages/transformers/models/bert/modeling_bert.py", line 1073, in forward
+    buffered_token_type_ids_expanded = buffered_token_type_ids.expand(batch_size, seq_length)
+RuntimeError: The expanded size of the tensor (556) must match the existing size (512) at non-singleton dimension 1.  Target sizes: [4, 556].  Tensor sizes: [1, 512]

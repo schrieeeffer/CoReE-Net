@@ -1,0 +1,56 @@
+Sat Feb 14 01:08:10 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        Off |   00000000:0D:00.0 Off |                  Off |
+| 36%   29C    P8             20W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Loading features...
+Creating datasets...
+Initializing Model...
+Epoch 1/10
+Train Loss: 0.4854
+Dev Precision: 0.6692, Recall: 0.9665, F1: 0.7908, Acc: 0.6645
+New Best Model Saved! F1: 0.7908
+Epoch 2/10
+Train Loss: 0.4550
+Dev Precision: 0.6687, Recall: 0.9728, F1: 0.7926, Acc: 0.6659
+New Best Model Saved! F1: 0.7926
+Epoch 3/10
+Train Loss: 0.4358
+Dev Precision: 0.6706, Recall: 0.9673, F1: 0.7921, Acc: 0.6668
+Epoch 4/10
+Train Loss: 0.4182
+Dev Precision: 0.6786, Recall: 0.9453, F1: 0.7900, Acc: 0.6703
+Epoch 5/10
+Train Loss: 0.3991
+Dev Precision: 0.6735, Recall: 0.9632, F1: 0.7927, Acc: 0.6695
+New Best Model Saved! F1: 0.7927
+Epoch 6/10
+Train Loss: 0.3815
+Dev Precision: 0.6784, Recall: 0.9429, F1: 0.7891, Acc: 0.6693
+Epoch 7/10
+Train Loss: 0.3648
+Dev Precision: 0.6783, Recall: 0.9419, F1: 0.7887, Acc: 0.6688
+Epoch 8/10
+Train Loss: 0.3481
+Dev Precision: 0.6837, Recall: 0.9166, F1: 0.7832, Acc: 0.6671
+Epoch 9/10
+Train Loss: 0.5140
+Dev Precision: 0.6561, Recall: 1.0000, F1: 0.7924, Acc: 0.6561
+Epoch 10/10
+Train Loss: 0.5345
+Dev Precision: 0.6561, Recall: 1.0000, F1: 0.7923, Acc: 0.6561

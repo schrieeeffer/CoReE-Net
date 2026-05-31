@@ -1,0 +1,41 @@
+========== SLURM作业信息 ==========
+作业ID: 10188
+开始时间: Fri Mar 20 05:25:39 PM UTC 2026
+CUDA_VISIBLE_DEVICES: 
+========== 初始化Conda环境 ==========
+========== 验证 GPU 状态 ==========
+nvidia-smi 输出:
+Fri Mar 20 17:25:41 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        On  |   00000000:B1:00.0 Off |                  Off |
+| 36%   28C    P8             14W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+========== 开始训练 ==========
+args: Namespace(adam_epsilon=1e-06, bert_lr=5e-05, cei_causal_drop=0.3, cei_enable=False, cei_entity_drop=0.5, cei_lambda_int=0.0, cei_lambda_inv=0.0, cei_margin=0.2, cei_noncausal_drop=0.1, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, dual_classifier_dropout=0.1, dual_classifier_hidden=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=5e-05, load_path='', log_dir='./logs/docred/train_bert_hn_cbam_dual.log', max_grad_norm=1.0, max_height=42, max_seq_length=512, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', negative_alpha=8.0, num_class=97, num_labels=4, num_train_epochs=30, pair_interaction_dropout=0.1, pair_interaction_heads=4, pair_interaction_hidden=512, pos_loss_weight=2.4, positive_alpha=1, relation_gate_dropout=0.1, relation_gate_hidden=256, save_path='./checkpoint/docred/train_bert_hn_cbam_dual.pt', seed=66, test_batch_size=8, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=256, unet_out_dim=256, use_dual_classifier=True, use_pair_interaction=True, use_relation_bias=False, use_relation_gate=True, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 1
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/docred/train_augmented_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 23610
+Warmup steps: 1416
+========== 作业完成 ==========
+结束时间: Fri Mar 20 05:26:21 PM UTC 2026

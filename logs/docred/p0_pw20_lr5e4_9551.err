@@ -1,0 +1,5 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/cuda/__init__.py:546: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+AssertionError

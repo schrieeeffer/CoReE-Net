@@ -1,0 +1,4 @@
+args: Namespace(adam_epsilon=1e-06, bert_lr=5e-05, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=3e-05, load_path='', log_dir='./logs/docred/train_opf_hn.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=20, pos_loss_weight=1.0, save_path='./checkpoint/docred/train_opf_hn.pt', seed=42, test_batch_size=4, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_opf_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+load preprocessed data from ./dataset/docred/train_opf_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.

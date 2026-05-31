@@ -1,0 +1,17 @@
+  sque                          - 查看当前作业队列详细情况
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+Loading Model 1 from ./checkpoint/docred/stb_k6_na9pw26_s3407_rtry.pt...
+Model 1 Predictions: 15648
+Model 1 Result: F1=76.25% | P=80.23% | R=72.64%
+Loading Model 2 from ./checkpoint/docred/stb_k6_na9pw26_s3407_rtry.pt...
+Model 2 Predictions: 15648
+Model 2 Result: F1=76.25% | P=80.23% | R=72.64%
+Ensemble Mode: primary
+Ensemble Predictions: 15648
+Evaluating Ensemble Result...
+==============================
+Ensemble Result:
+F1: 76.25%
+Precision: 80.23%
+Recall: 72.64%
+==============================

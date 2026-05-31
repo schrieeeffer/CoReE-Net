@@ -1,0 +1,6 @@
+  sque                          - 查看当前作业队列详细情况
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, cei_causal_drop=0.3, cei_enable=False, cei_entity_drop=0.5, cei_lambda_int=0.0, cei_lambda_inv=0.0, cei_margin=0.2, cei_noncausal_drop=0.1, channel_type='context-based', config_name='', data_dir='./dataset/Re-DocRED', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=0.0005, load_path='', log_dir='./logs/docred/p0_seed66_pw24_lr5e4.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', negative_alpha=8.0, num_class=97, num_labels=3, num_train_epochs=15, pos_loss_weight=2.4, positive_alpha=1, relation_gate_dropout=0.1, relation_gate_hidden=256, save_path='./checkpoint/docred/p0_seed66_pw24_lr5e4.pt', seed=66, test_batch_size=4, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, use_relation_bias=True, use_relation_gate=False, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 0
+torch.cuda.is_available(): False
+WARNING: CUDA not available!

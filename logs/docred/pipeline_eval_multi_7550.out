@@ -1,0 +1,38 @@
+Step 1: Skipping candidate generation (using existing ./dataset/verifier_eval/dev_candidates.json)...
+Step 2: Running verifier inference with multiple thresholds...
+Using device: cuda
+CUDA device count: 1
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+Loading data...
+Loading verifier from ./checkpoint/docred/verifier_markers_best.pt...
+Running inference...
+combining results...
+
+Evaluating with threshold: 0.5
+Final predictions count: 20092
+Threshold: 0.5 | Precision: 0.6735 | Recall: 0.7829 | F1: 0.7240
+
+Evaluating with threshold: 0.6
+Final predictions count: 18482
+Threshold: 0.6 | Precision: 0.6917 | Recall: 0.7396 | F1: 0.7149
+
+Evaluating with threshold: 0.7
+Final predictions count: 16023
+Threshold: 0.7 | Precision: 0.7203 | Recall: 0.6678 | F1: 0.6931
+
+Evaluating with threshold: 0.8
+Final predictions count: 12497
+Threshold: 0.8 | Precision: 0.7595 | Recall: 0.5492 | F1: 0.6375
+
+Evaluating with threshold: 0.9
+Final predictions count: 7938
+Threshold: 0.9 | Precision: 0.8141 | Recall: 0.3739 | F1: 0.5124
+
+Evaluating with threshold: 0.95
+Final predictions count: 5082
+Threshold: 0.95 | Precision: 0.8638 | Recall: 0.2540 | F1: 0.3926
+==================================================
+Best Threshold: 0.5
+Best F1: 0.7240
+==================================================

@@ -1,0 +1,16 @@
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+Loading Model 1 from ./checkpoint/docred/train_bert_hn_w1.5.pt...
+Model 1 Predictions: 14015
+Loading Model 2 from ./checkpoint/docred/train_bert_hn_w2.0.pt...
+Model 2 Predictions: 16670
+Loading Model 3 from ./checkpoint/docred/train_bert_hn_w2.5.pt...
+Model 3 Predictions: 15161
+Performing 3-Model Union Ensemble...
+Ensemble Predictions: 19414
+Evaluating Ensemble Result...
+==============================
+Ensemble Result (w=1.5 + w=2.0 + w=2.5):
+F1: 76.17%
+Precision: 71.99%
+Recall: 80.87%
+==============================

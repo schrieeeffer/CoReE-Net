@@ -1,0 +1,28 @@
+{
+  "checkpoint": "./checkpoint/docred/train_bert_hn_redocred_aug_w2.0.pt",
+  "candidates": "./dataset/verifier_eval/dev_candidates.json",
+  "baseline_th_0.5": {
+    "th": 0.5,
+    "f1": 0.7623419910697442,
+    "f1ign": 0.7527033912818263,
+    "p": 0.834963493594159,
+    "r": 0.7013422818791947,
+    "n_pred": 14518
+  },
+  "best_global_threshold": {
+    "th": 0.13,
+    "f1": 0.768642672312397,
+    "f1ign": 0.7553203403160346,
+    "p": 0.7815116000956709,
+    "r": 0.7561906965980097,
+    "n_pred": 16724
+  },
+  "optimistic_per_relation_threshold": {
+    "f1": 0.7738577212261423,
+    "f1ign": 0.7627969320752278,
+    "p": 0.8165349778377337,
+    "r": 0.7354200416570238,
+    "n_pred": 15567
+  },
+  "num_candidates": 27884
+}

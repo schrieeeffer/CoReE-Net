@@ -1,0 +1,25 @@
+Loading data...
+Loading verifier from ./checkpoint/docred/verifier_markers_best.pt...
+Running inference...
+Combining results and searching for best threshold...
+Thresh: 0.01 | P: 0.5338 | R: 0.8612 | F1: 0.6591
+Thresh: 0.05 | P: 0.5339 | R: 0.8612 | F1: 0.6591
+Thresh: 0.10 | P: 0.5347 | R: 0.8610 | F1: 0.6597
+Thresh: 0.15 | P: 0.5386 | R: 0.8599 | F1: 0.6623
+Thresh: 0.20 | P: 0.5473 | R: 0.8555 | F1: 0.6675
+Thresh: 0.25 | P: 0.5648 | R: 0.8478 | F1: 0.6779
+Thresh: 0.30 | P: 0.5882 | R: 0.8359 | F1: 0.6905
+Thresh: 0.35 | P: 0.6179 | R: 0.8198 | F1: 0.7047
+Thresh: 0.40 | P: 0.6541 | R: 0.7992 | F1: 0.7194
+Thresh: 0.45 | P: 0.6972 | R: 0.7774 | F1: 0.7351
+Thresh: 0.50 | P: 0.7477 | R: 0.7527 | F1: 0.7502
+Thresh: 0.60 | P: 0.8116 | R: 0.7079 | F1: 0.7562
+Thresh: 0.70 | P: 0.8460 | R: 0.6540 | F1: 0.7377
+Thresh: 0.80 | P: 0.8792 | R: 0.5546 | F1: 0.6801
+==================================================
+BEST Result at Threshold: 0.60
+Precision: 0.8116
+Recall: 0.7079
+F1: 0.7562
+Saved best predictions to verifier_final_pred.json
+==================================================

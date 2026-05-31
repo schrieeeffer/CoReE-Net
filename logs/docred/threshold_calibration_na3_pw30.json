@@ -1,0 +1,36 @@
+{
+  "checkpoint": "./checkpoint/docred/train_bert_hn_redocred_aug_na3_pw30.pt",
+  "scores": "./dataset/verifier_eval/scores_na3_pw30.json",
+  "baseline_th_0.5": {
+    "f1": 0.7642408524200854,
+    "f1ign": 0.7542698816049058,
+    "p": 0.8308308988382362,
+    "r": 0.7075329784772043,
+    "n_pred": 14719,
+    "th": 0.5
+  },
+  "best_global_threshold": {
+    "f1": 0.7642408524200854,
+    "f1ign": 0.7542698816049058,
+    "p": 0.8308308988382362,
+    "r": 0.7075329784772043,
+    "n_pred": 14719,
+    "th": 0.5
+  },
+  "kfold_per_relation_threshold": {
+    "f1": 0.7607879633938266,
+    "f1ign": 0.750168264848291,
+    "p": 0.8201458096448399,
+    "r": 0.7094422587364037,
+    "n_pred": 14951,
+    "k_folds": 5
+  },
+  "optimistic_per_relation_threshold": {
+    "f1": 0.7643514905572031,
+    "f1ign": 0.7543245656032183,
+    "p": 0.8299776286353467,
+    "r": 0.7083429761629253,
+    "n_pred": 14751
+  },
+  "num_candidates": 27884
+}

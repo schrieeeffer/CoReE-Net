@@ -1,0 +1,29 @@
+  sque                          - 查看当前作业队列详细情况
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+Loading ./checkpoint/docred/s77p_k6_na10pw22_lr45_s2028.pt...
+Model 1 predictions: 15396
+Model 1 Result: F1=76.34% | P=81.02% | R=72.17%
+Loading ./checkpoint/docred/s77p_k6_na10pw23_lr45_s2027.pt...
+Model 2 predictions: 15407
+Model 2 Result: F1=76.03% | P=80.66% | R=71.90%
+Loading ./checkpoint/docred/s77r_k6_na9pw22_lr45_s3410_r1.pt...
+Model 3 predictions: 15813
+Model 3 Result: F1=76.18% | P=79.73% | R=72.94%
+Loading ./checkpoint/docred/s77p_k6_na11pw22_lr45_s66.pt...
+Model 4 predictions: 15489
+Model 4 Result: F1=75.75% | P=80.14% | R=71.82%
+Loading ./checkpoint/docred/full_k6g_na9pw26_s2025.pt...
+Model 5 predictions: 15781
+Model 5 Result: F1=76.30% | P=79.94% | R=72.99%
+Loading ./checkpoint/docred/stb_k6_na9pw26_s3407_rtry.pt...
+Model 6 predictions: 15651
+Model 6 Result: F1=76.24% | P=80.22% | R=72.64%
+Applying voting mechanism (min 2 votes out of 6, mode=threshold)...
+Ensemble Predictions: 17585
+Evaluating Ensemble Result...
+==============================
+Voting Ensemble Result:
+F1: 77.57%
+Precision: 76.91%
+Recall: 78.25%
+==============================

@@ -1,0 +1,24 @@
+========== SLURM JOB INFO ==========
+Job ID: 6859
+Node: user
+GPU: 
+Failed to initialize NVML: Insufficient Permissions
+========== STARTING TRAINING ==========
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, channel_type='context-based', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=0.0005, load_path='', log_dir='./logs/docred/train_bert_hn_dim3.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=3, num_train_epochs=30, save_path='./checkpoint/docred/train_bert_hn_dim3.pt', seed=66, test_batch_size=4, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+load preprocessed data from ./dataset/docred/train_augmented_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 24360
+Warmup steps: 1461
+| epoch  0 | step  100 | min/b  8.09 | lr [2.0533880903490757e-06, 6.844626967830253e-06, 3.4223134839151266e-05] | train loss 4151.701
+| epoch  0 | step  200 | min/b  8.03 | lr [4.1067761806981514e-06, 1.3689253935660506e-05, 6.844626967830253e-05] | train loss 636.873
+| epoch  0 | step  300 | min/b  8.12 | lr [6.160164271047228e-06, 2.0533880903490758e-05, 0.0001026694045174538] | train loss 572.670
+| epoch  0 | step  400 | min/b  8.79 | lr [8.213552361396303e-06, 2.7378507871321012e-05, 0.00013689253935660506] | train loss 461.091
+| epoch  0 | step  500 | min/b  8.39 | lr [1.0266940451745379e-05, 3.4223134839151266e-05, 0.00017111567419575633] | train loss 449.860
+| epoch  0 | step  600 | min/b  7.91 | lr [1.2320328542094455e-05, 4.1067761806981516e-05, 0.0002053388090349076] | train loss 365.192
+| epoch  0 | step  700 | min/b  8.02 | lr [1.4373716632443531e-05, 4.791238877481177e-05, 0.00023956194387405886] | train loss 337.074
+| epoch  0 | step  800 | min/b  7.96 | lr [1.6427104722792606e-05, 5.4757015742642024e-05, 0.0002737850787132101] | train loss 321.187
+-----------------------------------------------------------------------------------------
+| epoch   0 | time: 138.33s | dev_result:{'dev_F1': 45.227900276121495, 'dev_F1_ign': 44.58799825620227, 'dev_re_p': 73.34198572355614, 'dev_re_r': 32.69497801434853, 'dev_average_loss': 0.36232842528820036}
+-----------------------------------------------------------------------------------------
+| epoch   0 | best_f1:0.45227900276121497

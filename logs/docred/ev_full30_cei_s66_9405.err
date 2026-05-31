@@ -1,0 +1,39 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.8.10). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/auth/__init__.py:52: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/oauth2/__init__.py:38: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+Some weights of the model checkpoint at ./bert-base-cased/AI-ModelScope/bert-base-cased were not used when initializing BertModel: ['cls.predictions.transform.dense.bias', 'cls.seq_relationship.weight', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.bias', 'cls.predictions.decoder.weight', 'cls.seq_relationship.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.predictions.transform.dense.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/cuda/__init__.py:546: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "tools/postprocess/extract_base_scores.py", line 194, in <module>
+    main()
+  File "tools/postprocess/extract_base_scores.py", line 99, in main
+    checkpoint = torch.load(args.model_path, map_location=args.device)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 815, in load
+    return _legacy_load(opened_file, map_location, pickle_module, **pickle_load_args)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 1043, in _legacy_load
+    result = unpickler.load()
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 980, in persistent_load
+    wrap_storage=restore_location(obj, location),
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 1083, in restore_location
+    return default_restore_location(storage, map_location)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 217, in default_restore_location
+    result = fn(storage, location)
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/serialization.py", line 185, in _cuda_deserialize
+    return torch.UntypedStorage(obj.nbytes(), device=torch.device(location))
+RuntimeError: CUDA error: CUDA-capable device(s) is/are busy or unavailable
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "experiments/cei_validation/calibrate_scores.py", line 153, in <module>
+    main()
+  File "experiments/cei_validation/calibrate_scores.py", line 55, in main
+    scores = np.array(json.load(open(args.scores_path)), dtype=np.float32)
+FileNotFoundError: [Errno 2] No such file or directory: './dataset/verifier_eval/scores_full30_cei_s66.json'

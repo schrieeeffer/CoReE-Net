@@ -1,0 +1,43 @@
+========== SLURM JOB INFO ==========
+Job ID: 8216
+Node: user
+GPU: 
+Tue Mar  3 09:53:56 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        Off |   00000000:0D:00.0 Off |                  Off |
+| 36%   31C    P0             60W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+========== STARTING TRAINING ==========
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, channel_type='context-based', config_name='', data_dir='./dataset/opf', dataset='docred', dev_file='dev_opf.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=0.0005, load_path='', log_dir='./logs/docred/train_bert_opf.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=3, num_train_epochs=30, pos_loss_weight=2.5, save_path='./checkpoint/docred/train_bert_opf.pt', seed=66, test_batch_size=4, test_file='dev_opf.json', tokenizer_name='', train_batch_size=4, train_file='train_opf.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+# of documents 8443.
+# of positive examples 55509.
+# of negative examples 3540151.
+# 0 examples len>512 and max len is 321.
+finish reading ./dataset/opf/train_opf.json and save preprocessed data to ./dataset/opf/train_opf_bert_docred.pkl.
+# of documents 1422.
+# of positive examples 11302.
+# of negative examples 579436.
+# 0 examples len>512 and max len is 308.
+finish reading ./dataset/opf/dev_opf.json and save preprocessed data to ./dataset/opf/dev_opf_bert_docred.pkl.
+load preprocessed data from ./dataset/opf/dev_opf_bert_docred.pkl.
+Total steps: 63300
+Warmup steps: 3798
+| epoch  0 | step  100 | min/b  5.29 | lr [7.898894154818326e-07, 2.6329647182727753e-06, 1.3164823591363876e-05] | train loss 6073.974
+| epoch  0 | step  200 | min/b  5.31 | lr [1.5797788309636651e-06, 5.2659294365455505e-06, 2.6329647182727753e-05] | train loss 3204.749
+| epoch  0 | step  300 | min/b  5.24 | lr [2.3696682464454976e-06, 7.898894154818326e-06, 3.949447077409163e-05] | train loss 397.899
+| epoch  0 | step  400 | min/b  5.27 | lr [3.1595576619273302e-06, 1.0531858873091101e-05, 5.2659294365455505e-05] | train loss 309.558

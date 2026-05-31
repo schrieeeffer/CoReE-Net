@@ -1,0 +1,578 @@
+  sque                          - 查看当前作业队列详细情况
+True 1
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, cei_causal_drop=0.3, cei_enable=False, cei_entity_drop=0.5, cei_lambda_int=0.0, cei_lambda_inv=0.0, cei_margin=0.2, cei_noncausal_drop=0.1, channel_type='context-based', config_name='', data_dir='./dataset/Re-DocRED', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=0.0005, load_path='', log_dir='./logs/docred/p0_pw24_lr5e4.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', negative_alpha=8.0, num_class=97, num_labels=3, num_train_epochs=15, pos_loss_weight=2.4, positive_alpha=1, relation_gate_dropout=0.1, relation_gate_hidden=256, save_path='./checkpoint/docred/p0_pw24_lr5e4.pt', seed=66, test_batch_size=4, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, use_relation_bias=True, use_relation_gate=False, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 1
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/Re-DocRED/train_augmented_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/Re-DocRED/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/Re-DocRED/test_bert_docred.pkl.
+Total steps: 11805
+Warmup steps: 708
+| epoch  0 | step  100 | min/b  0.23 | lr [4.23728813559322e-06, 1.4124293785310736e-05, 7.062146892655367e-05] | train loss 4.566
+| epoch  0 | step  200 | min/b  0.22 | lr [8.47457627118644e-06, 2.8248587570621472e-05, 0.00014124293785310735] | train loss 1.665
+| epoch  0 | step  300 | min/b  0.22 | lr [1.2711864406779661e-05, 4.2372881355932206e-05, 0.000211864406779661] | train loss 1.152
+| epoch  0 | step  400 | min/b  0.22 | lr [1.694915254237288e-05, 5.6497175141242944e-05, 0.0002824858757062147] | train loss 0.947
+| epoch  0 | step  500 | min/b  0.22 | lr [2.1186440677966103e-05, 7.062146892655367e-05, 0.0003531073446327684] | train loss 0.815
+| epoch  0 | step  600 | min/b  0.22 | lr [2.5423728813559322e-05, 8.474576271186441e-05, 0.000423728813559322] | train loss 0.762
+| epoch  0 | step  700 | min/b  0.21 | lr [2.9661016949152544e-05, 9.887005649717515e-05, 0.0004943502824858757] | train loss 0.732
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   0 | time:  9.87s | dev_result:{'dev_F1': 55.60050081864587, 'dev_F1_ign': 53.022075091509954, 'dev_re_p': 47.61629825140218, 'dev_re_r': 66.80166628095348, 'dev_average_loss': 0.5126054289340973}
+-----------------------------------------------------------------------------------------
+| epoch   0 | best_f1:0.5560050081864587
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  1 | step  800 | min/b  0.03 | lr [2.9751284130846177e-05, 9.917094710282058e-05, 0.000495854735514103] | train loss 0.700
+| epoch  1 | step  900 | min/b  0.22 | lr [2.948094079480941e-05, 9.82698026493647e-05, 0.0004913490132468234] | train loss 0.628
+| epoch  1 | step 1000 | min/b  0.21 | lr [2.9210597458772644e-05, 9.736865819590881e-05, 0.00048684329097954405] | train loss 0.605
+| epoch  1 | step 1100 | min/b  0.21 | lr [2.8940254122735876e-05, 9.646751374245291e-05, 0.00048233756871226456] | train loss 0.611
+| epoch  1 | step 1200 | min/b  0.22 | lr [2.8669910786699108e-05, 9.556636928899703e-05, 0.00047783184644498513] | train loss 0.554
+| epoch  1 | step 1300 | min/b  0.22 | lr [2.8399567450662343e-05, 9.466522483554114e-05, 0.0004733261241777057] | train loss 0.583
+| epoch  1 | step 1400 | min/b  0.21 | lr [2.8129224114625574e-05, 9.376408038208526e-05, 0.0004688204019104262] | train loss 0.552
+| epoch  1 | step 1500 | min/b  0.21 | lr [2.785888077858881e-05, 9.286293592862936e-05, 0.00046431467964314684] | train loss 0.551
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   1 | time:  8.82s | dev_result:{'dev_F1': 60.2183406113537, 'dev_F1_ign': 57.53480014886711, 'dev_re_p': 48.35881610324029, 'dev_re_r': 79.78477204350844, 'dev_average_loss': 0.4547642879486084}
+-----------------------------------------------------------------------------------------
+| epoch   1 | best_f1:0.602183406113537
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  2 | step 1600 | min/b  0.05 | lr [2.758853744255204e-05, 9.196179147517347e-05, 0.00045980895737586736] | train loss 0.530
+| epoch  2 | step 1700 | min/b  0.22 | lr [2.7318194106515273e-05, 9.106064702171759e-05, 0.00045530323510858787] | train loss 0.449
+| epoch  2 | step 1800 | min/b  0.21 | lr [2.7047850770478508e-05, 9.01595025682617e-05, 0.0004507975128413085] | train loss 0.421
+| epoch  2 | step 1900 | min/b  0.23 | lr [2.677750743444174e-05, 8.925835811480581e-05, 0.000446291790574029] | train loss 0.456
+| epoch  2 | step 2000 | min/b  0.21 | lr [2.6507164098404975e-05, 8.835721366134992e-05, 0.0004417860683067496] | train loss 0.427
+| epoch  2 | step 2100 | min/b  0.21 | lr [2.623682076236821e-05, 8.745606920789402e-05, 0.00043728034603947015] | train loss 0.431
+| epoch  2 | step 2200 | min/b  0.22 | lr [2.5966477426331442e-05, 8.655492475443814e-05, 0.00043277462377219067] | train loss 0.433
+| epoch  2 | step 2300 | min/b  0.21 | lr [2.5696134090294677e-05, 8.565378030098225e-05, 0.0004282689015049113] | train loss 0.444
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   2 | time:  8.81s | dev_result:{'dev_F1': 69.2820348651087, 'dev_F1_ign': 67.62598521326674, 'dev_re_p': 69.7019382795573, 'dev_re_r': 68.86716037954177, 'dev_average_loss': 0.4072112535238266}
+-----------------------------------------------------------------------------------------
+| epoch   2 | best_f1:0.692820348651087
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  3 | step 2400 | min/b  0.08 | lr [2.542579075425791e-05, 8.475263584752637e-05, 0.0004237631792376318] | train loss 0.411
+| epoch  3 | step 2500 | min/b  0.22 | lr [2.515544741822114e-05, 8.385149139407047e-05, 0.0004192574569703523] | train loss 0.353
+| epoch  3 | step 2600 | min/b  0.22 | lr [2.4885104082184376e-05, 8.295034694061458e-05, 0.00041475173470307294] | train loss 0.348
+| epoch  3 | step 2700 | min/b  0.22 | lr [2.4614760746147607e-05, 8.20492024871587e-05, 0.00041024601243579346] | train loss 0.376
+| epoch  3 | step 2800 | min/b  0.22 | lr [2.4344417410110842e-05, 8.11480580337028e-05, 0.00040574029016851403] | train loss 0.337
+| epoch  3 | step 2900 | min/b  0.21 | lr [2.4074074074074074e-05, 8.024691358024692e-05, 0.0004012345679012346] | train loss 0.351
+| epoch  3 | step 3000 | min/b  0.22 | lr [2.3803730738037306e-05, 7.934576912679103e-05, 0.0003967288456339551] | train loss 0.348
+| epoch  3 | step 3100 | min/b  0.21 | lr [2.353338740200054e-05, 7.844462467333514e-05, 0.0003922231233666757] | train loss 0.337
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   3 | time: 11.65s | dev_result:{'dev_F1': 67.60083686079892, 'dev_F1_ign': 65.21169571101811, 'dev_re_p': 58.324238099236005, 'dev_re_r': 80.38648461004398, 'dev_average_loss': 0.3929677864313126}
+-----------------------------------------------------------------------------------------
+| epoch  4 | step 3200 | min/b  0.12 | lr [2.3263044065963776e-05, 7.754348021987926e-05, 0.00038771740109939625] | train loss 0.310
+| epoch  4 | step 3300 | min/b  0.22 | lr [2.2992700729927008e-05, 7.664233576642336e-05, 0.00038321167883211677] | train loss 0.292
+| epoch  4 | step 3400 | min/b  0.23 | lr [2.2722357393890243e-05, 7.574119131296748e-05, 0.00037870595656483734] | train loss 0.301
+| epoch  4 | step 3500 | min/b  0.22 | lr [2.2452014057853475e-05, 7.484004685951159e-05, 0.0003742002342975579] | train loss 0.297
+| epoch  4 | step 3600 | min/b  0.23 | lr [2.218167072181671e-05, 7.393890240605569e-05, 0.0003696945120302785] | train loss 0.290
+| epoch  4 | step 3700 | min/b  0.23 | lr [2.191132738577994e-05, 7.303775795259981e-05, 0.00036518878976299904] | train loss 0.291
+| epoch  4 | step 3800 | min/b  0.23 | lr [2.1640984049743173e-05, 7.213661349914392e-05, 0.00036068306749571956] | train loss 0.288
+| epoch  4 | step 3900 | min/b  0.21 | lr [2.137064071370641e-05, 7.123546904568804e-05, 0.00035617734522844013] | train loss 0.284
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   4 | time:  8.95s | dev_result:{'dev_F1': 71.44020899463467, 'dev_F1_ign': 69.66155497382857, 'dev_re_p': 69.42942942942943, 'dev_re_r': 73.57093265447813, 'dev_average_loss': 0.3843716900348663}
+-----------------------------------------------------------------------------------------
+| epoch   4 | best_f1:0.7144020899463468
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  5 | step 4000 | min/b  0.15 | lr [2.110029737766964e-05, 7.033432459223214e-05, 0.0003516716229611607] | train loss 0.274
+| epoch  5 | step 4100 | min/b  0.23 | lr [2.0829954041632872e-05, 6.943318013877625e-05, 0.0003471659006938812] | train loss 0.240
+| epoch  5 | step 4200 | min/b  0.22 | lr [2.0559610705596107e-05, 6.853203568532037e-05, 0.0003426601784266018] | train loss 0.242
+| epoch  5 | step 4300 | min/b  0.23 | lr [2.028926736955934e-05, 6.763089123186447e-05, 0.00033815445615932235] | train loss 0.248
+| epoch  5 | step 4400 | min/b  0.23 | lr [2.0018924033522574e-05, 6.672974677840859e-05, 0.0003336487338920429] | train loss 0.250
+| epoch  5 | step 4500 | min/b  0.23 | lr [1.974858069748581e-05, 6.58286023249527e-05, 0.00032914301162476344] | train loss 0.241
+| epoch  5 | step 4600 | min/b  0.23 | lr [1.947823736144904e-05, 6.49274578714968e-05, 0.000324637289357484] | train loss 0.242
+| epoch  5 | step 4700 | min/b  0.23 | lr [1.9207894025412276e-05, 6.402631341804092e-05, 0.0003201315670902046] | train loss 0.239
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   5 | time: 10.56s | dev_result:{'dev_F1': 73.54119077991041, 'dev_F1_ign': 72.12089449613484, 'dev_re_p': 75.46423135464231, 'dev_re_r': 71.71372367507522, 'dev_average_loss': 0.38933127641677856}
+-----------------------------------------------------------------------------------------
+| epoch   5 | best_f1:0.7354119077991041
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  6 | step 4800 | min/b  0.17 | lr [1.8937550689375507e-05, 6.312516896458503e-05, 0.0003156258448229251] | train loss 0.220
+| epoch  6 | step 4900 | min/b  0.23 | lr [1.8667207353338743e-05, 6.222402451112915e-05, 0.0003111201225556457] | train loss 0.196
+| epoch  6 | step 5000 | min/b  0.23 | lr [1.8396864017301974e-05, 6.132288005767325e-05, 0.00030661440028836623] | train loss 0.193
+| epoch  6 | step 5100 | min/b  0.22 | lr [1.8126520681265206e-05, 6.042173560421735e-05, 0.00030210867802108675] | train loss 0.199
+| epoch  6 | step 5200 | min/b  0.23 | lr [1.785617734522844e-05, 5.952059115076147e-05, 0.00029760295575380737] | train loss 0.218
+| epoch  6 | step 5300 | min/b  0.24 | lr [1.7585834009191673e-05, 5.861944669730558e-05, 0.0002930972334865279] | train loss 0.188
+| epoch  6 | step 5400 | min/b  0.23 | lr [1.7315490673154905e-05, 5.7718302243849684e-05, 0.0002885915112192484] | train loss 0.221
+| epoch  6 | step 5500 | min/b  0.23 | lr [1.704514733711814e-05, 5.68171577903938e-05, 0.000284085788951969] | train loss 0.207
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   6 | time:  8.87s | dev_result:{'dev_F1': 73.8169822304771, 'dev_F1_ign': 72.07490011341166, 'dev_re_p': 70.86060993134281, 'dev_re_r': 77.03077991205738, 'dev_average_loss': 0.3848503029346466}
+-----------------------------------------------------------------------------------------
+| epoch   6 | best_f1:0.7381698223047709
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  7 | step 5600 | min/b  0.21 | lr [1.677480400108137e-05, 5.591601333693791e-05, 0.00027958006668468954] | train loss 0.173
+| epoch  7 | step 5700 | min/b  0.24 | lr [1.650446066504461e-05, 5.501486888348203e-05, 0.00027507434441741016] | train loss 0.174
+| epoch  7 | step 5800 | min/b  0.24 | lr [1.623411732900784e-05, 5.4113724430026134e-05, 0.0002705686221501307] | train loss 0.189
+| epoch  7 | step 5900 | min/b  0.24 | lr [1.5963773992971073e-05, 5.321257997657024e-05, 0.0002660628998828512] | train loss 0.169
+| epoch  7 | step 6000 | min/b  0.23 | lr [1.569343065693431e-05, 5.231143552311436e-05, 0.0002615571776155718] | train loss 0.181
+| epoch  7 | step 6100 | min/b  0.22 | lr [1.542308732089754e-05, 5.1410291069658465e-05, 0.00025705145534829233] | train loss 0.177
+| epoch  7 | step 6200 | min/b  0.22 | lr [1.5152743984860775e-05, 5.0509146616202584e-05, 0.0002525457330810129] | train loss 0.167
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   7 | time:  9.71s | dev_result:{'dev_F1': 73.69673617407072, 'dev_F1_ign': 72.02095652532327, 'dev_re_p': 72.20741727737064, 'dev_re_r': 75.24878500347143, 'dev_average_loss': 0.4072998977899551}
+-----------------------------------------------------------------------------------------
+| epoch  8 | step 6300 | min/b  0.01 | lr [1.4882400648824007e-05, 4.960800216274669e-05, 0.00024804001081373347] | train loss 0.177
+| epoch  8 | step 6400 | min/b  0.23 | lr [1.461205731278724e-05, 4.87068577092908e-05, 0.000243534288546454] | train loss 0.146
+| epoch  8 | step 6500 | min/b  0.24 | lr [1.4341713976750472e-05, 4.780571325583491e-05, 0.00023902856627917456] | train loss 0.153
+| epoch  8 | step 6600 | min/b  0.22 | lr [1.4071370640713707e-05, 4.690456880237902e-05, 0.0002345228440118951] | train loss 0.146
+| epoch  8 | step 6700 | min/b  0.22 | lr [1.380102730467694e-05, 4.6003424348923133e-05, 0.00023001712174461567] | train loss 0.148
+| epoch  8 | step 6800 | min/b  0.23 | lr [1.3530683968640174e-05, 4.5102279895467246e-05, 0.00022551139947733624] | train loss 0.149
+| epoch  8 | step 6900 | min/b  0.22 | lr [1.3260340632603406e-05, 4.420113544201135e-05, 0.00022100567721005678] | train loss 0.150
+| epoch  8 | step 7000 | min/b  0.23 | lr [1.298999729656664e-05, 4.3299990988555464e-05, 0.00021649995494277732] | train loss 0.147
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   8 | time:  8.76s | dev_result:{'dev_F1': 74.42343772550151, 'dev_F1_ign': 72.91385733195493, 'dev_re_p': 74.25839525372963, 'dev_re_r': 74.5892154593844, 'dev_average_loss': 0.42498396146297457}
+-----------------------------------------------------------------------------------------
+| epoch   8 | best_f1:0.7442343772550152
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch  9 | step 7100 | min/b  0.04 | lr [1.2719653960529873e-05, 4.239884653509958e-05, 0.0002119942326754979] | train loss 0.148
+| epoch  9 | step 7200 | min/b  0.23 | lr [1.2449310624493108e-05, 4.149770208164369e-05, 0.00020748851040821846] | train loss 0.130
+| epoch  9 | step 7300 | min/b  0.23 | lr [1.217896728845634e-05, 4.0596557628187795e-05, 0.00020298278814093898] | train loss 0.120
+| epoch  9 | step 7400 | min/b  0.23 | lr [1.1908623952419573e-05, 3.969541317473191e-05, 0.00019847706587365954] | train loss 0.129
+| epoch  9 | step 7500 | min/b  0.23 | lr [1.1638280616382806e-05, 3.879426872127602e-05, 0.00019397134360638011] | train loss 0.131
+| epoch  9 | step 7600 | min/b  0.23 | lr [1.136793728034604e-05, 3.789312426782013e-05, 0.00018946562133910066] | train loss 0.122
+| epoch  9 | step 7700 | min/b  0.23 | lr [1.1097593944309273e-05, 3.6991979814364245e-05, 0.00018495989907182123] | train loss 0.126
+| epoch  9 | step 7800 | min/b  0.23 | lr [1.0827250608272507e-05, 3.609083536090835e-05, 0.00018045417680454177] | train loss 0.125
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch   9 | time:  9.94s | dev_result:{'dev_F1': 74.807326007326, 'dev_F1_ign': 73.35363942958303, 'dev_re_p': 75.79122379906181, 'dev_re_r': 73.8486461467253, 'dev_average_loss': 0.4509647982120514}
+-----------------------------------------------------------------------------------------
+| epoch   9 | best_f1:0.74807326007326
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch 10 | step 7900 | min/b  0.07 | lr [1.055690727223574e-05, 3.5189690907452464e-05, 0.00017594845453726234] | train loss 0.109
+| epoch 10 | step 8000 | min/b  0.23 | lr [1.0286563936198973e-05, 3.4288546453996576e-05, 0.00017144273226998288] | train loss 0.114
+| epoch 10 | step 8100 | min/b  0.23 | lr [1.0016220600162207e-05, 3.338740200054069e-05, 0.00016693701000270345] | train loss 0.107
+| epoch 10 | step 8200 | min/b  0.23 | lr [9.745877264125439e-06, 3.2486257547084794e-05, 0.000162431287735424] | train loss 0.109
+| epoch 10 | step 8300 | min/b  0.23 | lr [9.475533928088672e-06, 3.158511309362891e-05, 0.00015792556546814453] | train loss 0.107
+| epoch 10 | step 8400 | min/b  0.23 | lr [9.205190592051907e-06, 3.068396864017302e-05, 0.0001534198432008651] | train loss 0.102
+| epoch 10 | step 8500 | min/b  0.23 | lr [8.93484725601514e-06, 2.9782824186717135e-05, 0.00014891412093358567] | train loss 0.107
+| epoch 10 | step 8600 | min/b  0.23 | lr [8.664503919978372e-06, 2.888167973326124e-05, 0.0001444083986663062] | train loss 0.106
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch  10 | time:  8.77s | dev_result:{'dev_F1': 75.31729050033707, 'dev_F1_ign': 73.8893020603885, 'dev_re_p': 76.32626388641359, 'dev_re_r': 74.33464475815784, 'dev_average_loss': 0.45270973873138426}
+-----------------------------------------------------------------------------------------
+| epoch  10 | best_f1:0.7531729050033706
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch 11 | step 8700 | min/b  0.09 | lr [8.394160583941606e-06, 2.7980535279805354e-05, 0.00013990267639902676] | train loss 0.100
+| epoch 11 | step 8800 | min/b  0.23 | lr [8.12381724790484e-06, 2.7079390826349466e-05, 0.00013539695413174733] | train loss 0.090
+| epoch 11 | step 8900 | min/b  0.23 | lr [7.853473911868073e-06, 2.617824637289358e-05, 0.0001308912318644679] | train loss 0.090
+| epoch 11 | step 9000 | min/b  0.23 | lr [7.583130575831305e-06, 2.5277101919437684e-05, 0.0001263855095971884] | train loss 0.089
+| epoch 11 | step 9100 | min/b  0.23 | lr [7.312787239794539e-06, 2.4375957465981797e-05, 0.00012187978732990898] | train loss 0.089
+| epoch 11 | step 9200 | min/b  0.23 | lr [7.042443903757773e-06, 2.347481301252591e-05, 0.00011737406506262954] | train loss 0.099
+| epoch 11 | step 9300 | min/b  0.23 | lr [6.7721005677210054e-06, 2.257366855907002e-05, 0.0001128683427953501] | train loss 0.090
+| epoch 11 | step 9400 | min/b  0.23 | lr [6.501757231684239e-06, 2.167252410561413e-05, 0.00010836262052807065] | train loss 0.088
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch  11 | time:  8.75s | dev_result:{'dev_F1': 75.56093135772605, 'dev_F1_ign': 74.32446836857778, 'dev_re_p': 79.14607880400355, 'dev_re_r': 72.28650775283499, 'dev_average_loss': 0.4821868063211441}
+-----------------------------------------------------------------------------------------
+| epoch  11 | best_f1:0.7556093135772605
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch 12 | step 9500 | min/b  0.12 | lr [6.231413895647473e-06, 2.0771379652158244e-05, 0.00010385689826079122] | train loss 0.081
+| epoch 12 | step 9600 | min/b  0.23 | lr [5.961070559610706e-06, 1.9870235198702353e-05, 9.935117599351176e-05] | train loss 0.078
+| epoch 12 | step 9700 | min/b  0.23 | lr [5.690727223573939e-06, 1.8969090745246465e-05, 9.484545372623232e-05] | train loss 0.079
+| epoch 12 | step 9800 | min/b  0.23 | lr [5.4203838875371725e-06, 1.8067946291790575e-05, 9.033973145895287e-05] | train loss 0.080
+| epoch 12 | step 9900 | min/b  0.23 | lr [5.150040551500406e-06, 1.7166801838334687e-05, 8.583400919167343e-05] | train loss 0.081
+| epoch 12 | step 10000 | min/b  0.23 | lr [4.8796972154636385e-06, 1.6265657384878796e-05, 8.132828692439398e-05] | train loss 0.081
+| epoch 12 | step 10100 | min/b  0.24 | lr [4.609353879426873e-06, 1.536451293142291e-05, 7.682256465711454e-05] | train loss 0.074
+| epoch 12 | step 10200 | min/b  0.24 | lr [4.339010543390105e-06, 1.4463368477967018e-05, 7.231684238983508e-05] | train loss 0.079
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch  12 | time:  9.72s | dev_result:{'dev_F1': 75.48671482796621, 'dev_F1_ign': 74.3039321127614, 'dev_re_p': 80.14820592823713, 'dev_re_r': 71.33765332099051, 'dev_average_loss': 0.5029240297079086}
+-----------------------------------------------------------------------------------------
+| epoch 13 | step 10300 | min/b  0.16 | lr [4.068667207353339e-06, 1.356222402451113e-05, 6.781112012255565e-05] | train loss 0.066
+| epoch 13 | step 10400 | min/b  0.23 | lr [3.798323871316572e-06, 1.266107957105524e-05, 6.33053978552762e-05] | train loss 0.071
+| epoch 13 | step 10500 | min/b  0.23 | lr [3.5279805352798056e-06, 1.1759935117599352e-05, 5.879967558799676e-05] | train loss 0.069
+| epoch 13 | step 10600 | min/b  0.23 | lr [3.257637199243039e-06, 1.0858790664143463e-05, 5.429395332071731e-05] | train loss 0.072
+| epoch 13 | step 10700 | min/b  0.22 | lr [2.987293863206272e-06, 9.957646210687574e-06, 4.978823105343787e-05] | train loss 0.071
+| epoch 13 | step 10800 | min/b  0.22 | lr [2.7169505271695055e-06, 9.056501757231685e-06, 4.5282508786158425e-05] | train loss 0.065
+| epoch 13 | step 10900 | min/b  0.23 | lr [2.4466071911327385e-06, 8.155357303775795e-06, 4.077678651887898e-05] | train loss 0.074
+| epoch 13 | step 11000 | min/b  0.23 | lr [2.176263855095972e-06, 7.254212850319906e-06, 3.627106425159953e-05] | train loss 0.062
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch  13 | time:  8.68s | dev_result:{'dev_F1': 75.77765507086323, 'dev_F1_ign': 74.62423979879304, 'dev_re_p': 80.65169126289669, 'dev_re_r': 71.45915297384865, 'dev_average_loss': 0.518575229048729}
+-----------------------------------------------------------------------------------------
+| epoch  13 | best_f1:0.7577765507086324
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.
+| epoch 14 | step 11100 | min/b  0.19 | lr [1.9059205190592053e-06, 6.353068396864017e-06, 3.1765341984320086e-05] | train loss 0.063
+| epoch 14 | step 11200 | min/b  0.22 | lr [1.6355771830224385e-06, 5.451923943408129e-06, 2.725961971704064e-05] | train loss 0.059
+| epoch 14 | step 11300 | min/b  0.24 | lr [1.3652338469856717e-06, 4.55077948995224e-06, 2.2753897449761198e-05] | train loss 0.065
+| epoch 14 | step 11400 | min/b  0.23 | lr [1.0948905109489052e-06, 3.64963503649635e-06, 1.824817518248175e-05] | train loss 0.057
+| epoch 14 | step 11500 | min/b  0.22 | lr [8.245471749121385e-07, 2.7484905830404613e-06, 1.3742452915202308e-05] | train loss 0.065
+| epoch 14 | step 11600 | min/b  0.23 | lr [5.542038388753717e-07, 1.8473461295845724e-06, 9.236730647922862e-06] | train loss 0.065
+| epoch 14 | step 11700 | min/b  0.23 | lr [2.8386050283860505e-07, 9.462016761286834e-07, 4.731008380643417e-06] | train loss 0.061
+| epoch 14 | step 11800 | min/b  0.23 | lr [1.3517166801838334e-08, 4.505722267279445e-08, 2.2528611336397224e-07] | train loss 0.063
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+| epoch  14 | time: 10.22s | dev_result:{'dev_F1': 75.89211745573931, 'dev_F1_ign': 74.74725788805739, 'dev_re_p': 80.79310119553146, 'dev_re_r': 71.55172413793103, 'dev_average_loss': 0.5182447932958603}
+-----------------------------------------------------------------------------------------
+| epoch  14 | best_f1:0.7589211745573932
+Found new best model. Generating submission on Test set...
+Evaluating step 0/125
+Evaluating step 10/125
+Evaluating step 20/125
+Evaluating step 30/125
+Evaluating step 40/125
+Evaluating step 50/125
+Evaluating step 60/125
+Evaluating step 70/125
+Evaluating step 80/125
+Evaluating step 90/125
+Evaluating step 100/125
+Evaluating step 110/125
+Evaluating step 120/125
+Submission generated.

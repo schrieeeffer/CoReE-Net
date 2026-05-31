@@ -1,0 +1,2 @@
+Failed to initialize NVML: Insufficient Permissions
+Loading checkpoint: ./checkpoint/docred/bert_w2.4_best.pt

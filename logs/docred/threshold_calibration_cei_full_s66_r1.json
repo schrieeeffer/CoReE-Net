@@ -1,0 +1,36 @@
+{
+  "checkpoint": "./checkpoint/docred/train_bert_cei_full_s66_r1.pt",
+  "scores": "./dataset/verifier_eval/scores_cei_full_s66_r1.json",
+  "baseline_th_0.5": {
+    "f1": 0.763331035779184,
+    "f1ign": 0.7533171134785558,
+    "p": 0.8324449911165779,
+    "r": 0.7048137005322842,
+    "n_pred": 14634,
+    "th": 0.5
+  },
+  "best_global_threshold": {
+    "f1": 0.7685945459994007,
+    "f1ign": 0.7562114761693767,
+    "p": 0.7972149695387293,
+    "r": 0.7419578801203425,
+    "n_pred": 16086,
+    "th": 0.18
+  },
+  "kfold_per_relation_threshold": {
+    "f1": 0.7646988240940725,
+    "f1ign": 0.752216713361663,
+    "p": 0.7940443558435086,
+    "r": 0.737445035871326,
+    "n_pred": 16052,
+    "k_folds": 5
+  },
+  "optimistic_per_relation_threshold": {
+    "f1": 0.7768976897689769,
+    "f1ign": 0.7650978979777447,
+    "p": 0.8068677552037891,
+    "r": 0.7490742883591761,
+    "n_pred": 16046
+  },
+  "num_candidates": 27884
+}

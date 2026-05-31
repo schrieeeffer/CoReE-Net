@@ -1,0 +1,24 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/api_core/_python_version_support.py:246: FutureWarning: You are using a non-supported Python version (3.8.20). Google will not post any further updates to google.api_core supporting this Python version. Please upgrade to the latest Python version, or at least Python 3.10, and then update google.api_core.
+  warnings.warn(message, FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/auth/__init__.py:52: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/google/oauth2/__init__.py:38: FutureWarning: You are using a Python version 3.8 past its end of life. Google will update google-auth with critical bug fixes on a best-effort basis, but not with any other fixes or features. Please upgrade your Python version, and then update google-auth.
+  warnings.warn(eol_message.format("3.8"), FutureWarning)
+Some weights of the model checkpoint at ./bert-base-cased/AI-ModelScope/bert-base-cased were not used when initializing BertModel: ['cls.predictions.transform.dense.bias', 'cls.predictions.transform.LayerNorm.bias', 'cls.predictions.bias', 'cls.predictions.transform.LayerNorm.weight', 'cls.seq_relationship.bias', 'cls.predictions.decoder.weight', 'cls.predictions.transform.dense.weight', 'cls.seq_relationship.weight']
+- This IS expected if you are initializing BertModel from the checkpoint of a model trained on another task or with another architecture (e.g. initializing a BertForSequenceClassification model from a BertForPreTraining model).
+- This IS NOT expected if you are initializing BertModel from the checkpoint of a model that you expect to be exactly identical (initializing a BertForSequenceClassification model from a BertForSequenceClassification model).
+Traceback (most recent call last):
+  File "/data/users/yanrongen/DocuNet/tools/postprocess/ensemble_vote.py", line 151, in <module>
+    main()
+  File "/data/users/yanrongen/DocuNet/tools/postprocess/ensemble_vote.py", line 117, in main
+    model.load_state_dict(torch.load(ckpt, map_location=device)['checkpoint'])
+  File "/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 2041, in load_state_dict
+    raise RuntimeError('Error(s) in loading state_dict for {}:\n\t{}'.format(
+RuntimeError: Error(s) in loading state_dict for DocREModel:
+	Unexpected key(s) in state_dict: "bert_attnres_fallback_gate.weight", "bert_attnres_fallback_gate.bias". 
+	size mismatch for liner.weight: copying a param with shape torch.Size([256, 768]) from checkpoint, the shape in current model is torch.Size([3, 768]).
+	size mismatch for liner.bias: copying a param with shape torch.Size([256]) from checkpoint, the shape in current model is torch.Size([3]).
+	size mismatch for segmentation_net.inc.conv.double_conv.0.weight: copying a param with shape torch.Size([256, 256, 3, 3]) from checkpoint, the shape in current model is torch.Size([256, 3, 3, 3]).
+	size mismatch for pair_interaction_ffn.0.weight: copying a param with shape torch.Size([512, 256]) from checkpoint, the shape in current model is torch.Size([256, 256]).
+	size mismatch for pair_interaction_ffn.0.bias: copying a param with shape torch.Size([512]) from checkpoint, the shape in current model is torch.Size([256]).
+	size mismatch for pair_interaction_ffn.3.weight: copying a param with shape torch.Size([256, 512]) from checkpoint, the shape in current model is torch.Size([256, 256]).

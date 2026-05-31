@@ -1,0 +1,8 @@
+/data/users/yanrongen/DocuNet/env/lib/python3.8/site-packages/torch/cuda/__init__.py:546: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+Traceback (most recent call last):
+  File "./train_balanceloss.py", line 403, in <module>
+    main()
+  File "./train_balanceloss.py", line 346, in main
+    raise RuntimeError("CUDA not available!")
+RuntimeError: CUDA not available!

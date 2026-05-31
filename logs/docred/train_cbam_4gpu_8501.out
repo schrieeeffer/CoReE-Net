@@ -1,0 +1,54 @@
+========== SLURM作业信息 ==========
+作业ID: 8501
+开始时间: Fri Mar  6 01:11:38 AM UTC 2026
+分配的GPU: 0,1,2,3
+========== 初始化Conda环境 ==========
+========== 验证 GPU 状态 ==========
+nvidia-smi 输出:
+Fri Mar  6 01:11:39 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        Off |   00000000:0D:00.0 Off |                  Off |
+| 36%   31C    P8             21W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   1  NVIDIA GeForce RTX 4090        Off |   00000000:4C:00.0 Off |                  Off |
+| 36%   30C    P8             19W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   2  NVIDIA GeForce RTX 4090        Off |   00000000:61:00.0 Off |                  Off |
+| 35%   32C    P8             21W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+|   3  NVIDIA GeForce RTX 4090        Off |   00000000:B1:00.0 Off |                  Off |
+| 35%   32C    P8             14W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+========== 开始训练 ==========
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=2e-05, load_path='', log_dir='./logs/docred/train_bert_hn_cbam_4gpu.log', max_grad_norm=1.0, max_height=42, max_seq_length=512, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=30, pos_loss_weight=3.0, save_path='./checkpoint/docred/train_bert_hn_cbam_4gpu.pt', seed=66, test_batch_size=8, test_file='test.json', tokenizer_name='', train_batch_size=16, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=256, unet_out_dim=256, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: 0,1,2,3
+torch.cuda.device_count(): 4
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/docred/train_augmented_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Let's use 4 GPUs!
+Total steps: 5880
+Warmup steps: 352
+========== 作业完成 ==========
+结束时间: Fri Mar  6 01:11:57 AM UTC 2026

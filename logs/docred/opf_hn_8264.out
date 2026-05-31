@@ -1,0 +1,69 @@
+args: Namespace(adam_epsilon=1e-06, bert_lr=5e-05, channel_type='', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=-1, gradient_accumulation_steps=1, learning_rate=3e-05, load_path='', log_dir='./logs/docred/train_opf_hn.log', max_grad_norm=1.0, max_height=42, max_seq_length=512, model_name_or_path='./bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=20, pos_loss_weight=2.4, save_path='./checkpoint/docred/train_opf_hn.pt', seed=42, test_batch_size=1, test_file='test.json', tokenizer_name='', train_batch_size=4, train_file='train_opf_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=3, unet_out_dim=256, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 1
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/docred/train_opf_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 15260
+Warmup steps: 915
+| epoch  0 | step  100 | min/b  0.08 | lr [5.46448087431694e-06, 1.092896174863388e-05, 3.2786885245901638e-06] | train loss 650.103
+| epoch  0 | step  200 | min/b  0.08 | lr [1.092896174863388e-05, 2.185792349726776e-05, 6.5573770491803276e-06] | train loss 400.951
+| epoch  0 | step  300 | min/b  0.08 | lr [1.6393442622950818e-05, 3.2786885245901635e-05, 9.836065573770491e-06] | train loss 142.788
+| epoch  0 | step  400 | min/b  0.08 | lr [2.185792349726776e-05, 4.371584699453552e-05, 1.3114754098360655e-05] | train loss 47.293
+| epoch  0 | step  500 | min/b  0.08 | lr [2.7322404371584703e-05, 5.4644808743169406e-05, 1.639344262295082e-05] | train loss 30.060
+| epoch  0 | step  600 | min/b  0.08 | lr [3.2786885245901635e-05, 6.557377049180327e-05, 1.9672131147540982e-05] | train loss 26.197
+| epoch  0 | step  700 | min/b  0.08 | lr [3.825136612021858e-05, 7.650273224043716e-05, 2.2950819672131146e-05] | train loss 25.443
+-----------------------------------------------------------------------------------------
+Evaluating step 0/500
+Evaluating step 10/500
+Evaluating step 20/500
+Evaluating step 30/500
+Evaluating step 40/500
+Evaluating step 50/500
+Evaluating step 60/500
+Evaluating step 70/500
+Evaluating step 80/500
+Evaluating step 90/500
+Evaluating step 100/500
+Evaluating step 110/500
+Evaluating step 120/500
+Evaluating step 130/500
+Evaluating step 140/500
+Evaluating step 150/500
+Evaluating step 160/500
+Evaluating step 170/500
+Evaluating step 180/500
+Evaluating step 190/500
+Evaluating step 200/500
+Evaluating step 210/500
+Evaluating step 220/500
+Evaluating step 230/500
+Evaluating step 240/500
+Evaluating step 250/500
+Evaluating step 260/500
+Evaluating step 270/500
+Evaluating step 280/500
+Evaluating step 290/500
+Evaluating step 300/500
+Evaluating step 310/500
+Evaluating step 320/500
+Evaluating step 330/500
+Evaluating step 340/500
+Evaluating step 350/500
+Evaluating step 360/500
+Evaluating step 370/500
+Evaluating step 380/500
+Evaluating step 390/500
+Evaluating step 400/500
+Evaluating step 410/500
+Evaluating step 420/500
+Evaluating step 430/500
+Evaluating step 440/500
+Evaluating step 450/500
+Evaluating step 460/500
+Evaluating step 470/500
+Evaluating step 480/500
+Evaluating step 490/500

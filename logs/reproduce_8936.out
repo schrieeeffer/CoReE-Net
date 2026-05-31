@@ -1,0 +1,289 @@
+========== Environment Info ==========
+Node: user
+Python: /data/users/yanrongen/DocuNet/env/bin/python
+CUDA_VISIBLE_DEVICES: 
+Tue Mar 10 11:45:51 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.65.06              Driver Version: 580.65.06      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 4090        Off |   00000000:61:00.0 Off |                  Off |
+| 36%   33C    P8             22W /  450W |       1MiB /  24564MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+==============================
+args: Namespace(adam_epsilon=1e-06, bert_lr=3e-05, channel_type='context-based', config_name='', data_dir='./dataset/docred', dataset='docred', dev_file='dev.json', down_dim=256, evaluation_steps=500, gradient_accumulation_steps=1, learning_rate=0.0005, load_path='', log_dir='logs/reproduce_7667.log', max_grad_norm=1.0, max_height=42, max_seq_length=1024, model_name_or_path='bert-base-cased/AI-ModelScope/bert-base-cased', num_class=97, num_labels=4, num_train_epochs=30, pos_loss_weight=2.0, save_path='checkpoint/model_reproduce_best.pt', seed=66, test_batch_size=2, test_file='test.json', tokenizer_name='', train_batch_size=2, train_file='train_augmented_hn.json', train_from_saved_model='', transformer_type='bert', unet_in_dim=256, unet_out_dim=256, warmup_ratio=0.06)
+CUDA_VISIBLE_DEVICES: None
+torch.cuda.device_count(): 1
+torch.cuda.is_available(): True
+Current device: 0
+Device name: NVIDIA GeForce RTX 4090
+load preprocessed data from ./dataset/docred/train_augmented_hn_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/dev_bert_docred.pkl.
+load preprocessed data from ./dataset/docred/test_bert_docred.pkl.
+Total steps: 47250
+Warmup steps: 2835
+| epoch  0 | step  100 | min/b  0.14 | lr [1.0582010582010582e-06, 3.527336860670194e-06, 1.763668430335097e-05] | train loss 4357.291
+| epoch  0 | step  200 | min/b  0.13 | lr [2.1164021164021164e-06, 7.054673721340388e-06, 3.527336860670194e-05] | train loss 1401.456
+| epoch  0 | step  300 | min/b  0.13 | lr [3.1746031746031746e-06, 1.0582010582010582e-05, 5.2910052910052905e-05] | train loss 834.293
+| epoch  0 | step  400 | min/b  0.12 | lr [4.232804232804233e-06, 1.4109347442680776e-05, 7.054673721340387e-05] | train loss 754.583
+| epoch  0 | step  500 | min/b  0.13 | lr [5.291005291005291e-06, 1.763668430335097e-05, 8.818342151675484e-05] | train loss 585.155
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+| epoch   0 | time:  6.18s | dev_result:{'dev_F1': 0.5932162847438167, 'dev_F1_ign': 0.5699398985935697, 'dev_re_p': 1.7131804365846919, 'dev_re_r': 0.3587132608192548, 'dev_average_loss': 0.6324503602385521}
+-----------------------------------------------------------------------------------------
+| epoch   0 | best_f1:0.005932162847438167
+Found new best model. Generating submission on Test set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+Submission generated.
+| epoch  0 | step  600 | min/b  0.42 | lr [6.349206349206349e-06, 2.1164021164021164e-05, 0.00010582010582010581] | train loss 540.608
+| epoch  0 | step  700 | min/b  0.13 | lr [7.4074074074074075e-06, 2.4691358024691357e-05, 0.0001234567901234568] | train loss 485.568
+| epoch  0 | step  800 | min/b  0.13 | lr [8.465608465608466e-06, 2.8218694885361552e-05, 0.00014109347442680775] | train loss 439.493
+| epoch  0 | step  900 | min/b  0.12 | lr [9.523809523809523e-06, 3.1746031746031745e-05, 0.00015873015873015873] | train loss 437.235
+| epoch  0 | step 1000 | min/b  0.13 | lr [1.0582010582010582e-05, 3.527336860670194e-05, 0.00017636684303350968] | train loss 377.751
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+| epoch   0 | time:  7.42s | dev_result:{'dev_F1': 0.8186922658938599, 'dev_F1_ign': 0.778007703271065, 'dev_re_p': 1.094855149694797, 'dev_re_r': 0.6537838463318677, 'dev_average_loss': 0.3971213885545731}
+-----------------------------------------------------------------------------------------
+| epoch   0 | best_f1:0.008186922658938599
+Found new best model. Generating submission on Test set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+Submission generated.
+| epoch  0 | step 1100 | min/b  0.45 | lr [1.164021164021164e-05, 3.8800705467372136e-05, 0.00019400352733686067] | train loss 364.628
+| epoch  0 | step 1200 | min/b  0.13 | lr [1.2698412698412699e-05, 4.232804232804233e-05, 0.00021164021164021162] | train loss 347.227
+| epoch  0 | step 1300 | min/b  0.12 | lr [1.3756613756613756e-05, 4.585537918871252e-05, 0.0002292768959435626] | train loss 343.861
+| epoch  0 | step 1400 | min/b  0.13 | lr [1.4814814814814815e-05, 4.938271604938271e-05, 0.0002469135802469136] | train loss 360.531
+| epoch  0 | step 1500 | min/b  0.13 | lr [1.5873015873015872e-05, 5.291005291005291e-05, 0.00026455026455026457] | train loss 338.251
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+| epoch   0 | time:  5.95s | dev_result:{'dev_F1': 0.7770762506070907, 'dev_F1_ign': 0.7354182688646349, 'dev_re_p': 0.9703690868133772, 'dev_re_r': 0.6479981485767183, 'dev_average_loss': 0.34974653548002244}
+-----------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+| epoch   0 | time:  6.10s | dev_result:{'dev_F1': 0.7490636704119851, 'dev_F1_ign': 0.7072593002773304, 'dev_re_p': 0.9349030470914127, 'dev_re_r': 0.6248553575561213, 'dev_average_loss': 0.34978430926799775}
+-----------------------------------------------------------------------------------------
+| epoch  1 | step 1600 | min/b  0.03 | lr [1.693121693121693e-05, 5.6437389770723105e-05, 0.0002821869488536155] | train loss 321.104
+| epoch  1 | step 1700 | min/b  0.13 | lr [1.798941798941799e-05, 5.99647266313933e-05, 0.0002998236331569665] | train loss 303.841
+| epoch  1 | step 1800 | min/b  0.13 | lr [1.9047619047619046e-05, 6.349206349206349e-05, 0.00031746031746031746] | train loss 309.171
+| epoch  1 | step 1900 | min/b  0.13 | lr [2.0105820105820105e-05, 6.701940035273369e-05, 0.00033509700176366844] | train loss 299.711
+| epoch  1 | step 2000 | min/b  0.12 | lr [2.1164021164021164e-05, 7.054673721340387e-05, 0.00035273368606701937] | train loss 297.701
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250
+| epoch   1 | time:  6.18s | dev_result:{'dev_F1': 0.7419183889772125, 'dev_F1_ign': 0.7003645484571336, 'dev_re_p': 0.9527266128300518, 'dev_re_r': 0.6074982642906734, 'dev_average_loss': 0.3260464748740196}
+-----------------------------------------------------------------------------------------
+| epoch  1 | step 2100 | min/b  0.23 | lr [2.222222222222222e-05, 7.407407407407407e-05, 0.00037037037037037035] | train loss 313.793
+| epoch  1 | step 2200 | min/b  0.13 | lr [2.328042328042328e-05, 7.760141093474427e-05, 0.00038800705467372133] | train loss 308.310
+| epoch  1 | step 2300 | min/b  0.13 | lr [2.4338624338624338e-05, 8.112874779541446e-05, 0.0004056437389770723] | train loss 285.152
+| epoch  1 | step 2400 | min/b  0.13 | lr [2.5396825396825397e-05, 8.465608465608466e-05, 0.00042328042328042324] | train loss 296.739
+| epoch  1 | step 2500 | min/b  0.13 | lr [2.6455026455026453e-05, 8.818342151675486e-05, 0.0004409171075837742] | train loss 298.137
+-----------------------------------------------------------------------------------------
+Evaluating on Dev set...
+Evaluating step 0/250
+Evaluating step 10/250
+Evaluating step 20/250
+Evaluating step 30/250
+Evaluating step 40/250
+Evaluating step 50/250
+Evaluating step 60/250
+Evaluating step 70/250
+Evaluating step 80/250
+Evaluating step 90/250
+Evaluating step 100/250
+Evaluating step 110/250
+Evaluating step 120/250
+Evaluating step 130/250
+Evaluating step 140/250
+Evaluating step 150/250
+Evaluating step 160/250
+Evaluating step 170/250
+Evaluating step 180/250
+Evaluating step 190/250
+Evaluating step 200/250
+Evaluating step 210/250
+Evaluating step 220/250
+Evaluating step 230/250
+Evaluating step 240/250

@@ -1,0 +1,12 @@
+/var/spool/slurmd/job09774/slurm_script: 4: source: not found
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch; ok=torch.cuda.is_available(); print(ok, torch.cuda.device_count());
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import torch; ok=torch.cuda.is_available(); print(ok, torch.cuda.device_count());
+    ^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'torch'
+slurmstepd-user: error: *** JOB 9774 ON user CANCELLED AT 2026-03-18T14:37:35 ***
